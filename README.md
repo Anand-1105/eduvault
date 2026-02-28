@@ -1,4 +1,4 @@
-# 🎓 EduVault - AI-Powered Security Questionnaire Automation
+#  EduVault - AI-Powered Security Questionnaire Automation
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.109.0-009688.svg?style=flat&logo=FastAPI&logoColor=white)](https://fastapi.tiangolo.com)
 [![React](https://img.shields.io/badge/React-18.2.0-61DAFB.svg?style=flat&logo=React&logoColor=black)](https://reactjs.org)
@@ -10,7 +10,7 @@
 
 ---
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Overview](#-overview)
 - [Key Features](#-key-features)
@@ -30,7 +30,7 @@
 
 ---
 
-## 🎯 Overview
+##  Overview
 
 EduVault is a production-ready SaaS platform that leverages Claude 3.5 Sonnet and FAISS vector search to automatically generate accurate, cited answers to vendor security questionnaires. Built for educational institutions and enterprises managing multiple vendor assessments.
 
@@ -48,45 +48,45 @@ Organizations spend **40-60 hours per month** manually answering repetitive secu
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-### 🤖 AI Answer Generation
+###  AI Answer Generation
 - **Claude 3.5 Sonnet** integration for natural language generation
 - **Confidence scoring** (0.0-1.0) with detailed explanations
 - **Evidence-based responses** with document citations
 - **Streaming support** for real-time answer generation
 
-### 📚 Document Management
+###  Document Management
 - **Multi-format support**: PDF and TXT documents
 - **Automatic chunking**: 512 tokens per chunk with 50-token overlap
 - **Semantic indexing**: OpenAI embeddings + FAISS vector store
 - **Version tracking**: Document versioning with labels
 
-### 🔍 Intelligent Retrieval
+###  Intelligent Retrieval
 - **Vector similarity search**: Top-K retrieval (default: 6 chunks)
 - **Similarity threshold**: Configurable (default: 0.45)
 - **Section-aware**: Preserves document structure and references
 - **Multi-document**: Searches across entire knowledge base
 
-### ✏️ Human Review & Editing
+###  Human Review & Editing
 - **In-line editing**: Modify AI-generated answers
 - **Regeneration**: Re-run AI for specific questions
 - **Version history**: Immutable audit trail
 - **Restore capability**: Rollback to any previous version
 
-### 📊 Observability & Metrics
+###  Observability & Metrics
 - **AI reliability dashboard**: Coverage %, confidence distribution
 - **Real-time audit logs**: All actions tracked with timestamps
 - **Confidence badges**: Visual indicators (High/Medium/Low)
 - **Coverage analysis**: Identifies unanswered questions
 
-### 📤 Export & Reporting
+###  Export & Reporting
 - **DOCX export**: Formatted Word documents with citations
 - **PDF export**: Professional reports with cover pages
 - **Citation preservation**: All evidence sources included
 - **Custom branding**: Organization name and metadata
 
-### 🔐 Security & Multi-tenancy
+###  Security & Multi-tenancy
 - **Supabase Auth**: JWT-based authentication
 - **Organization isolation**: Row-level security (RLS)
 - **Role-based access**: Admin, Reviewer, Viewer roles
@@ -94,7 +94,7 @@ Organizations spend **40-60 hours per month** manually answering repetitive secu
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ### System Design
 
@@ -145,7 +145,7 @@ Organizations spend **40-60 hours per month** manually answering repetitive secu
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - **React 18.2** - UI framework
@@ -182,7 +182,7 @@ Organizations spend **40-60 hours per month** manually answering repetitive secu
 
 ---
 
-## 📦 Prerequisites
+##  Prerequisites
 
 ### Required Software
 
@@ -208,7 +208,7 @@ Organizations spend **40-60 hours per month** manually answering repetitive secu
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ### 1. Clone Repository
 
@@ -256,7 +256,7 @@ docker ps
 
 ---
 
-## ⚙️ Configuration
+##  Configuration
 
 ### Environment Variables
 
@@ -852,7 +852,7 @@ npm run test:e2e
 
 ---
 
-## 🔒 Security
+##  Security
 
 ### Authentication & Authorization
 - **JWT tokens** via Supabase Auth (RS256 algorithm)
@@ -879,7 +879,7 @@ npm run test:e2e
 
 ---
 
-## 🚢 Deployment
+##  Deployment
 
 ### Production Checklist
 
@@ -919,7 +919,7 @@ docker-compose logs -f backend
 
 ---
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -995,7 +995,7 @@ npm run dev -- --debug
 
 ---
 
-## 📞 Support & Contact
+##  Support & Contact
 
 ### Documentation
 - **API Docs**: http://localhost:8000/docs (when running)
@@ -1014,13 +1014,13 @@ npm run dev -- --debug
 
 ---
 
-## 📄 License
+##  License
 
 Proprietary - All rights reserved
 
 ---
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - **Anthropic** for Claude 3.5 Sonnet API
 - **OpenAI** for embedding models
@@ -1029,7 +1029,7 @@ Proprietary - All rights reserved
 
 ---
 
-## 🎓 For Interviewers
+##  For Interviewers
 
 ### Key Technical Highlights
 
@@ -1091,7 +1091,5 @@ Proprietary - All rights reserved
 - Deployment and DevOps practices
 
 ---
-
-**Built with ❤️ using Claude 3.5 Sonnet, FastAPI, and React**
 
 *Last Updated: March 1, 2026*
