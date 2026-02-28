@@ -1,0 +1,850 @@
+backend-1  | /usr/local/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (6.0.0.post1)/charset_normalizer (3.4.4) doesn't match a supported version!
+backend-1  |   warnings.warn(
+backend-1  | INFO:     Started server process [1]
+backend-1  | INFO:     Waiting for application startup.
+backend-1  | 2026-02-28 17:26:24,428 INFO sqlalchemy.engine.Engine select pg_catalog.version()
+backend-1  | 2026-02-28 17:26:24,429 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 17:26:24,447 INFO sqlalchemy.engine.Engine select current_schema()
+backend-1  | 2026-02-28 17:26:24,447 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 17:26:24,451 INFO sqlalchemy.engine.Engine show standard_conforming_strings
+backend-1  | 2026-02-28 17:26:24,451 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 17:26:24,453 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:26:24,456 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:26:24,456 INFO sqlalchemy.engine.Engine [generated in 0.00023s] ('organizations', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:26:24,494 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:26:24,494 INFO sqlalchemy.engine.Engine [cached since 0.03768s ago] ('users', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:26:24,495 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:26:24,495 INFO sqlalchemy.engine.Engine [cached since 0.03941s ago] ('questionnaires', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:26:24,496 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:26:24,497 INFO sqlalchemy.engine.Engine [cached since 0.04053s ago] ('questions', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:26:24,497 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:26:24,497 INFO sqlalchemy.engine.Engine [cached since 0.04149s ago] ('reference_docs', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:26:24,498 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:26:24,498 INFO sqlalchemy.engine.Engine [cached since 0.04221s ago] ('doc_chunks', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:26:24,499 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:26:24,499 INFO sqlalchemy.engine.Engine [cached since 0.04287s ago] ('answers', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:26:24,499 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:26:24,499 INFO sqlalchemy.engine.Engine [cached since 0.0435s ago] ('versions', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:26:24,500 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:26:24,500 INFO sqlalchemy.engine.Engine [cached since 0.04416s ago] ('evidence_snippets', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:26:24,501 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:26:24,501 INFO sqlalchemy.engine.Engine [cached since 0.0448s ago] ('audit_logs', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:26:24,501 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | INFO:     Application startup complete.
+backend-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+backend-1  | INFO:     127.0.0.1:34664 - "GET /health HTTP/1.1" 200 OK
+backend-1  | 2026-02-28 17:27:35,077 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:27:35,115 INFO sqlalchemy.engine.Engine SELECT users.id AS users_id, users.org_id AS users_org_id, users.email AS users_email, users.full_name AS users_full_name, users.role AS users_role, users.created_at AS users_created_at 
+backend-1  | FROM users 
+backend-1  | WHERE users.id = $1::UUID
+backend-1  | 2026-02-28 17:27:35,116 INFO sqlalchemy.engine.Engine [generated in 0.00030s] ('97e50f46-55fa-4134-ae6c-865d81a5e176',)
+backend-1  | 2026-02-28 17:27:35,125 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:34676 - "GET /questionnaires HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+backend-1  |     response = await func(request)
+backend-1  |                ^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 191, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/routers/questionnaires.py", line 58, in list_questionnaires
+backend-1  |     .where(Questionnaire.org_id == user_row.org_id)
+backend-1  |                                    ^^^^^^^^^^^^^^^
+backend-1  | AttributeError: 'NoneType' object has no attribute 'org_id'
+backend-1  | INFO:     127.0.0.1:58360 - "GET /health HTTP/1.1" 200 OK
+backend-1  | 2026-02-28 17:28:09,859 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:28:09,859 INFO sqlalchemy.engine.Engine SELECT users.id AS users_id, users.org_id AS users_org_id, users.email AS users_email, users.full_name AS users_full_name, users.role AS users_role, users.created_at AS users_created_at 
+backend-1  | FROM users 
+backend-1  | WHERE users.id = $1::UUID
+backend-1  | 2026-02-28 17:28:09,859 INFO sqlalchemy.engine.Engine [cached since 34.75s ago] ('97e50f46-55fa-4134-ae6c-865d81a5e176',)
+backend-1  | 2026-02-28 17:28:09,861 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:58368 - "GET /questionnaires HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+backend-1  |     response = await func(request)
+backend-1  |                ^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 191, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/routers/questionnaires.py", line 58, in list_questionnaires
+backend-1  |     .where(Questionnaire.org_id == user_row.org_id)
+backend-1  |                                    ^^^^^^^^^^^^^^^
+backend-1  | AttributeError: 'NoneType' object has no attribute 'org_id'
+backend-1  | INFO:     127.0.0.1:53390 - "GET /health HTTP/1.1" 200 OK
+backend-1  | 2026-02-28 17:28:59,311 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:28:59,312 INFO sqlalchemy.engine.Engine SELECT users.id AS users_id, users.org_id AS users_org_id, users.email AS users_email, users.full_name AS users_full_name, users.role AS users_role, users.created_at AS users_created_at 
+backend-1  | FROM users 
+backend-1  | WHERE users.id = $1::UUID
+backend-1  | 2026-02-28 17:28:59,312 INFO sqlalchemy.engine.Engine [cached since 84.2s ago] ('97e50f46-55fa-4134-ae6c-865d81a5e176',)
+backend-1  | 2026-02-28 17:28:59,312 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:53394 - "GET /questionnaires HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+backend-1  |     response = await func(request)
+backend-1  |                ^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 191, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/routers/questionnaires.py", line 58, in list_questionnaires
+backend-1  |     .where(Questionnaire.org_id == user_row.org_id)
+backend-1  |                                    ^^^^^^^^^^^^^^^
+backend-1  | AttributeError: 'NoneType' object has no attribute 'org_id'
+backend-1  | INFO:     127.0.0.1:52204 - "GET /health HTTP/1.1" 200 OK
+backend-1  | 2026-02-28 17:29:52,396 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:29:52,396 INFO sqlalchemy.engine.Engine SELECT users.id AS users_id, users.org_id AS users_org_id, users.email AS users_email, users.full_name AS users_full_name, users.role AS users_role, users.created_at AS users_created_at 
+backend-1  | FROM users 
+backend-1  | WHERE users.id = $1::UUID
+backend-1  | 2026-02-28 17:29:52,396 INFO sqlalchemy.engine.Engine [cached since 137.3s ago] ('97e50f46-55fa-4134-ae6c-865d81a5e176',)
+backend-1  | 2026-02-28 17:29:52,397 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:52206 - "GET /questionnaires HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+backend-1  |     response = await func(request)
+backend-1  |                ^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 191, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/routers/questionnaires.py", line 58, in list_questionnaires
+backend-1  |     .where(Questionnaire.org_id == user_row.org_id)
+backend-1  |                                    ^^^^^^^^^^^^^^^
+backend-1  | AttributeError: 'NoneType' object has no attribute 'org_id'
+backend-1  | INFO:     127.0.0.1:54150 - "GET /health HTTP/1.1" 200 OK
+backend-1  | 2026-02-28 17:30:12,735 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:30:12,736 INFO sqlalchemy.engine.Engine SELECT users.id AS users_id, users.org_id AS users_org_id, users.email AS users_email, users.full_name AS users_full_name, users.role AS users_role, users.created_at AS users_created_at 
+backend-1  | FROM users 
+backend-1  | WHERE users.id = $1::UUID
+backend-1  | 2026-02-28 17:30:12,736 INFO sqlalchemy.engine.Engine [cached since 157.6s ago] ('97e50f46-55fa-4134-ae6c-865d81a5e176',)
+backend-1  | 2026-02-28 17:30:12,738 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:54152 - "GET /questionnaires HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+backend-1  |     response = await func(request)
+backend-1  |                ^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 191, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/routers/questionnaires.py", line 58, in list_questionnaires
+backend-1  |     .where(Questionnaire.org_id == user_row.org_id)
+backend-1  |                                    ^^^^^^^^^^^^^^^
+backend-1  | AttributeError: 'NoneType' object has no attribute 'org_id'
+backend-1  | INFO:     172.18.0.1:51634 - "GET /questionnaires HTTP/1.1" 403 Forbidden
+backend-1  | INFO:     172.18.0.1:51636 - "GET /questionnaires HTTP/1.1" 403 Forbidden
+backend-1  | INFO:     127.0.0.1:35138 - "GET /health HTTP/1.1" 200 OK
+backend-1  | 2026-02-28 17:37:00,458 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:37:00,458 INFO sqlalchemy.engine.Engine SELECT users.id AS users_id, users.org_id AS users_org_id, users.email AS users_email, users.full_name AS users_full_name, users.role AS users_role, users.created_at AS users_created_at 
+backend-1  | FROM users 
+backend-1  | WHERE users.id = $1::UUID
+backend-1  | 2026-02-28 17:37:00,458 INFO sqlalchemy.engine.Engine [cached since 565.4s ago] ('97e50f46-55fa-4134-ae6c-865d81a5e176',)
+backend-1  | 2026-02-28 17:37:00,509 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:35148 - "GET /questionnaires HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+backend-1  |     response = await func(request)
+backend-1  |                ^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 191, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/routers/questionnaires.py", line 58, in list_questionnaires
+backend-1  |     .where(Questionnaire.org_id == user_row.org_id)
+backend-1  |                                    ^^^^^^^^^^^^^^^
+backend-1  | AttributeError: 'NoneType' object has no attribute 'org_id'
+backend-1  | INFO:     Shutting down
+backend-1  | INFO:     Waiting for application shutdown.
+backend-1  | INFO:     Application shutdown complete.
+backend-1  | INFO:     Finished server process [1]
+backend-1  | INFO:     Started server process [1]
+backend-1  | INFO:     Waiting for application startup.
+backend-1  | 2026-02-28 17:37:47,763 INFO sqlalchemy.engine.Engine select pg_catalog.version()
+backend-1  | 2026-02-28 17:37:47,763 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 17:37:47,767 INFO sqlalchemy.engine.Engine select current_schema()
+backend-1  | 2026-02-28 17:37:47,767 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 17:37:47,770 INFO sqlalchemy.engine.Engine show standard_conforming_strings
+backend-1  | 2026-02-28 17:37:47,770 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 17:37:47,771 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:37:47,775 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:37:47,775 INFO sqlalchemy.engine.Engine [generated in 0.00020s] ('organizations', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:37:47,796 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:37:47,796 INFO sqlalchemy.engine.Engine [cached since 0.02149s ago] ('users', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:37:47,797 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:37:47,797 INFO sqlalchemy.engine.Engine [cached since 0.02252s ago] ('questionnaires', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:37:47,798 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:37:47,798 INFO sqlalchemy.engine.Engine [cached since 0.02323s ago] ('questions', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:37:47,798 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:37:47,799 INFO sqlalchemy.engine.Engine [cached since 0.02397s ago] ('reference_docs', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:37:47,799 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:37:47,799 INFO sqlalchemy.engine.Engine [cached since 0.02461s ago] ('doc_chunks', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:37:47,800 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:37:47,800 INFO sqlalchemy.engine.Engine [cached since 0.0252s ago] ('answers', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:37:47,800 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:37:47,800 INFO sqlalchemy.engine.Engine [cached since 0.02571s ago] ('versions', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:37:47,801 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:37:47,801 INFO sqlalchemy.engine.Engine [cached since 0.02617s ago] ('evidence_snippets', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:37:47,801 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:37:47,801 INFO sqlalchemy.engine.Engine [cached since 0.0267s ago] ('audit_logs', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:37:47,802 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | INFO:     Application startup complete.
+backend-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+backend-1  | INFO:     127.0.0.1:37974 - "GET /health HTTP/1.1" 200 OK
+backend-1  | 2026-02-28 17:37:48,391 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:37:48,422 INFO sqlalchemy.engine.Engine SELECT users.id AS users_id, users.org_id AS users_org_id, users.email AS users_email, users.full_name AS users_full_name, users.role AS users_role, users.created_at AS users_created_at 
+backend-1  | FROM users 
+backend-1  | WHERE users.id = $1::UUID
+backend-1  | 2026-02-28 17:37:48,422 INFO sqlalchemy.engine.Engine [generated in 0.00028s] ('97e50f46-55fa-4134-ae6c-865d81a5e176',)
+backend-1  | 2026-02-28 17:37:48,427 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:37978 - "GET /questionnaires HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+backend-1  |     response = await func(request)
+backend-1  |                ^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 191, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/routers/questionnaires.py", line 58, in list_questionnaires
+backend-1  |     .where(Questionnaire.org_id == user_row.org_id)
+backend-1  |                                    ^^^^^^^^^^^^^^^
+backend-1  | AttributeError: 'NoneType' object has no attribute 'org_id'
+backend-1  | INFO:     Shutting down
+backend-1  | INFO:     Waiting for application shutdown.
+backend-1  | INFO:     Application shutdown complete.
+backend-1  | INFO:     Finished server process [1]
+backend-1  | INFO:     Started server process [1]
+backend-1  | INFO:     Waiting for application startup.
+backend-1  | 2026-02-28 17:38:40,798 INFO sqlalchemy.engine.Engine select pg_catalog.version()
+backend-1  | 2026-02-28 17:38:40,798 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 17:38:40,800 INFO sqlalchemy.engine.Engine select current_schema()
+backend-1  | 2026-02-28 17:38:40,800 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 17:38:40,801 INFO sqlalchemy.engine.Engine show standard_conforming_strings
+backend-1  | 2026-02-28 17:38:40,802 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 17:38:40,803 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:38:40,807 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:38:40,807 INFO sqlalchemy.engine.Engine [generated in 0.00027s] ('organizations', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:38:40,817 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:38:40,817 INFO sqlalchemy.engine.Engine [cached since 0.00981s ago] ('users', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:38:40,818 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:38:40,818 INFO sqlalchemy.engine.Engine [cached since 0.01085s ago] ('questionnaires', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:38:40,818 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:38:40,818 INFO sqlalchemy.engine.Engine [cached since 0.01153s ago] ('questions', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:38:40,819 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:38:40,819 INFO sqlalchemy.engine.Engine [cached since 0.01216s ago] ('reference_docs', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:38:40,820 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:38:40,820 INFO sqlalchemy.engine.Engine [cached since 0.01287s ago] ('doc_chunks', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:38:40,820 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:38:40,820 INFO sqlalchemy.engine.Engine [cached since 0.0135s ago] ('answers', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:38:40,821 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:38:40,821 INFO sqlalchemy.engine.Engine [cached since 0.01411s ago] ('versions', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:38:40,821 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:38:40,822 INFO sqlalchemy.engine.Engine [cached since 0.01466s ago] ('evidence_snippets', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:38:40,822 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:38:40,822 INFO sqlalchemy.engine.Engine [cached since 0.01522s ago] ('audit_logs', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:38:40,823 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | INFO:     Application startup complete.
+backend-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+backend-1  | INFO:     127.0.0.1:47108 - "GET /health HTTP/1.1" 200 OK
+backend-1  | 2026-02-28 17:39:05,058 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:39:05,090 INFO sqlalchemy.engine.Engine SELECT users.id AS users_id, users.org_id AS users_org_id, users.email AS users_email, users.full_name AS users_full_name, users.role AS users_role, users.created_at AS users_created_at 
+backend-1  | FROM users 
+backend-1  | WHERE users.id = $1::UUID
+backend-1  | 2026-02-28 17:39:05,090 INFO sqlalchemy.engine.Engine [generated in 0.00020s] ('97e50f46-55fa-4134-ae6c-865d81a5e176',)
+backend-1  | 2026-02-28 17:39:05,095 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:47114 - "GET /questionnaires HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+backend-1  |     response = await func(request)
+backend-1  |                ^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 191, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/routers/questionnaires.py", line 58, in list_questionnaires
+backend-1  |     .where(Questionnaire.org_id == user_row.org_id)
+backend-1  |                                    ^^^^^^^^^^^^^^^
+backend-1  | AttributeError: 'NoneType' object has no attribute 'org_id'
+backend-1  | INFO:     Shutting down
+backend-1  | INFO:     Waiting for application shutdown.
+backend-1  | INFO:     Application shutdown complete.
+backend-1  | INFO:     Finished server process [1]
+backend-1  | INFO:     Started server process [1]
+backend-1  | INFO:     Waiting for application startup.
+backend-1  | 2026-02-28 17:44:11,835 INFO sqlalchemy.engine.Engine select pg_catalog.version()
+backend-1  | 2026-02-28 17:44:11,836 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 17:44:11,837 INFO sqlalchemy.engine.Engine select current_schema()
+backend-1  | 2026-02-28 17:44:11,837 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 17:44:11,839 INFO sqlalchemy.engine.Engine show standard_conforming_strings
+backend-1  | 2026-02-28 17:44:11,839 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 17:44:11,840 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:44:11,843 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:44:11,843 INFO sqlalchemy.engine.Engine [generated in 0.00019s] ('organizations', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:44:11,850 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:44:11,851 INFO sqlalchemy.engine.Engine [cached since 0.00759s ago] ('users', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:44:11,851 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:44:11,852 INFO sqlalchemy.engine.Engine [cached since 0.008519s ago] ('questionnaires', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:44:11,852 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:44:11,852 INFO sqlalchemy.engine.Engine [cached since 0.00942s ago] ('questions', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:44:11,853 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:44:11,853 INFO sqlalchemy.engine.Engine [cached since 0.01006s ago] ('reference_docs', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:44:11,854 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:44:11,854 INFO sqlalchemy.engine.Engine [cached since 0.01063s ago] ('doc_chunks', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:44:11,854 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:44:11,854 INFO sqlalchemy.engine.Engine [cached since 0.01119s ago] ('answers', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:44:11,855 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:44:11,855 INFO sqlalchemy.engine.Engine [cached since 0.01162s ago] ('versions', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:44:11,855 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:44:11,855 INFO sqlalchemy.engine.Engine [cached since 0.01207s ago] ('evidence_snippets', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:44:11,855 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 17:44:11,856 INFO sqlalchemy.engine.Engine [cached since 0.01252s ago] ('audit_logs', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 17:44:11,856 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | INFO:     Application startup complete.
+backend-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+backend-1  | INFO:     127.0.0.1:42582 - "GET /health HTTP/1.1" 200 OK
+backend-1  | 2026-02-28 17:44:30,822 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 17:44:30,866 INFO sqlalchemy.engine.Engine SELECT users.id AS users_id, users.org_id AS users_org_id, users.email AS users_email, users.full_name AS users_full_name, users.role AS users_role, users.created_at AS users_created_at 
+backend-1  | FROM users 
+backend-1  | WHERE users.id = $1::UUID
+backend-1  | 2026-02-28 17:44:30,867 INFO sqlalchemy.engine.Engine [generated in 0.00026s] ('97e50f46-55fa-4134-ae6c-865d81a5e176',)
+backend-1  | 2026-02-28 17:44:30,873 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:42584 - "GET /questionnaires HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+backend-1  |     response = await func(request)
+backend-1  |                ^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 191, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/routers/questionnaires.py", line 58, in list_questionnaires
+backend-1  |     .where(Questionnaire.org_id == user_row.org_id)
+backend-1  |                                    ^^^^^^^^^^^^^^^
+backend-1  | AttributeError: 'NoneType' object has no attribute 'org_id'
+backend-1  | INFO:     Shutting down
+backend-1  | INFO:     Waiting for application shutdown.
+backend-1  | INFO:     Application shutdown complete.
+backend-1  | INFO:     Finished server process [1]
+backend-1  | INFO:     Started server process [1]
+backend-1  | INFO:     Waiting for application startup.
+backend-1  | 2026-02-28 18:01:21,864 INFO sqlalchemy.engine.Engine select pg_catalog.version()
+backend-1  | 2026-02-28 18:01:21,864 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 18:01:21,865 INFO sqlalchemy.engine.Engine select current_schema()
+backend-1  | 2026-02-28 18:01:21,865 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 18:01:21,867 INFO sqlalchemy.engine.Engine show standard_conforming_strings
+backend-1  | 2026-02-28 18:01:21,867 INFO sqlalchemy.engine.Engine [raw sql] ()
+backend-1  | 2026-02-28 18:01:21,868 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 18:01:21,871 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 18:01:21,871 INFO sqlalchemy.engine.Engine [generated in 0.00021s] ('organizations', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 18:01:21,880 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 18:01:21,880 INFO sqlalchemy.engine.Engine [cached since 0.008702s ago] ('users', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 18:01:21,881 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 18:01:21,881 INFO sqlalchemy.engine.Engine [cached since 0.0096s ago] ('questionnaires', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 18:01:21,881 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 18:01:21,881 INFO sqlalchemy.engine.Engine [cached since 0.0102s ago] ('questions', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 18:01:21,882 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 18:01:21,882 INFO sqlalchemy.engine.Engine [cached since 0.01072s ago] ('reference_docs', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 18:01:21,882 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 18:01:21,882 INFO sqlalchemy.engine.Engine [cached since 0.01128s ago] ('doc_chunks', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 18:01:21,883 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 18:01:21,883 INFO sqlalchemy.engine.Engine [cached since 0.01181s ago] ('answers', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 18:01:21,883 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 18:01:21,883 INFO sqlalchemy.engine.Engine [cached since 0.01223s ago] ('versions', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 18:01:21,884 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 18:01:21,884 INFO sqlalchemy.engine.Engine [cached since 0.01262s ago] ('evidence_snippets', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 18:01:21,884 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+backend-1  | 2026-02-28 18:01:21,884 INFO sqlalchemy.engine.Engine [cached since 0.01308s ago] ('audit_logs', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+backend-1  | 2026-02-28 18:01:21,885 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | INFO:     Application startup complete.
+backend-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+backend-1  | INFO:     127.0.0.1:53594 - "GET /health HTTP/1.1" 200 OK
+backend-1  | 2026-02-28 18:01:48,470 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2026-02-28 18:01:48,511 INFO sqlalchemy.engine.Engine SELECT users.id AS users_id, users.org_id AS users_org_id, users.email AS users_email, users.full_name AS users_full_name, users.role AS users_role, users.created_at AS users_created_at 
+backend-1  | FROM users 
+backend-1  | WHERE users.id = $1::UUID
+backend-1  | 2026-02-28 18:01:48,511 INFO sqlalchemy.engine.Engine [generated in 0.00063s] ('97e50f46-55fa-4134-ae6c-865d81a5e176',)
+backend-1  | 2026-02-28 18:01:48,516 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:53604 - "GET /questionnaires HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 411, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 69, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+backend-1  |     response = await func(request)
+backend-1  |                ^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 191, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/routers/questionnaires.py", line 58, in list_questionnaires
+backend-1  |     .where(Questionnaire.org_id == user_row.org_id)
+backend-1  |                                    ^^^^^^^^^^^^^^^
+backend-1  | AttributeError: 'NoneType' object has no attribute 'org_id'

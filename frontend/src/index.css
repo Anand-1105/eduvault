@@ -1,0 +1,204 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Linear/Vercel Inspired Monochromatic Dark Theme */
+    --background: #09090b;
+    /* zinc-950 */
+    --surface: #18181b;
+    /* zinc-900 */
+    --surface-hover: #27272a;
+    /* zinc-800 */
+
+    --border: #27272a;
+    /* zinc-800 */
+    --border-subtle: #1f1f22;
+
+    --text-primary: #fafafa;
+    /* zinc-50 */
+    --text-secondary: #a1a1aa;
+    /* zinc-400 */
+    --text-tertiary: #71717a;
+    /* zinc-500 */
+
+    --accent: #e4e4e7;
+    /* zinc-200 */
+    --accent-hover: #ffffff;
+
+    /* Semantic Colors (Desaturated/Flat) */
+    --success: #4ade80;
+    --success-bg: rgba(74, 222, 128, 0.1);
+
+    --warning: #fbbf24;
+    --warning-bg: rgba(251, 191, 36, 0.1);
+
+    --danger: #f87171;
+    --danger-bg: rgba(248, 113, 113, 0.1);
+
+    --brand: #818cf8;
+    --brand-bg: rgba(129, 140, 248, 0.1);
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--background);
+  }
+
+  body {
+    background: var(--background);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: rgba(228, 228, 231, 0.2);
+    color: var(--text-primary);
+  }
+
+  /* Thin, minimal scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--surface-hover);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-tertiary);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
+  }
+}
+
+/* ── Typography & Layout Utilities ───────────────────────────────────── */
+@layer components {
+
+  /* No more glowing inputs, just clean 1px borders */
+  .field {
+    @apply w-full px-3 py-2 text-sm text-zinc-100 bg-zinc-900 border border-zinc-800 rounded-md outline-none transition-colors;
+    font-family: inherit;
+  }
+
+  .field:focus {
+    @apply border-zinc-600 bg-zinc-800/50;
+  }
+
+  .field::placeholder {
+    @apply text-zinc-500;
+  }
+
+  /* Linear-style Primary Button (Subtle gradient, mostly solid) */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 text-sm font-medium text-black cursor-pointer select-none transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+    background: #eeeeee;
+    border: 1px solid #ffffff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    background: #ffffff;
+  }
+
+  /* Linear-style Secondary Button */
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 text-sm font-medium text-zinc-300 cursor-pointer select-none transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 6px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  }
+
+  .btn-secondary:hover:not(:disabled) {
+    background: var(--surface-hover);
+    border-color: var(--border-subtle);
+    color: var(--text-primary);
+  }
+
+  /* Ghost button */
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 text-xs font-medium cursor-pointer select-none transition-colors duration-150 text-zinc-400 hover:text-zinc-100 hover:bg-zinc-800/50 rounded;
+    padding: 4px 8px;
+  }
+
+  /* Standard Flat Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  }
+
+  /* Pill badges (Flat, semantic) */
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 2px 8px;
+    border-radius: 4px;
+    border: 1px solid transparent;
+  }
+
+  .pill-neutral {
+    background: var(--surface-hover);
+    color: var(--text-secondary);
+    border-color: var(--border);
+  }
+
+  .pill-success {
+    background: var(--success-bg);
+    color: var(--success);
+    border-color: rgba(74, 222, 128, 0.2);
+  }
+
+  .pill-warning {
+    background: var(--warning-bg);
+    color: var(--warning);
+    border-color: rgba(251, 191, 36, 0.2);
+  }
+
+  .pill-danger {
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: rgba(248, 113, 113, 0.2);
+  }
+
+  .pill-brand {
+    background: var(--brand-bg);
+    color: var(--brand);
+    border-color: rgba(129, 140, 248, 0.2);
+  }
+}

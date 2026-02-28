@@ -1,0 +1,65 @@
+{
+  "timestamp": "2026-03-01T02:17:44.838392",
+  "results": [
+    {
+      "file_name": "doc_5mb.pdf",
+      "file_size_mb": 5.169676780700684,
+      "upload_time": 0.43480467796325684,
+      "ingestion_time": 0.00795435905456543,
+      "total_time": 0.44280099868774414,
+      "chunk_count": 74,
+      "memory_delta_mb": 5.203125,
+      "status": "success",
+      "doc_id": "3c84b055-c9e0-4791-8554-060ab8ccf03b"
+    },
+    {
+      "file_name": "doc_10mb.pdf",
+      "file_size_mb": 10.336248397827148,
+      "upload_time": 0.7263972759246826,
+      "ingestion_time": 0.013337135314941406,
+      "total_time": 0.7397885322570801,
+      "chunk_count": 148,
+      "memory_delta_mb": 10.34375,
+      "status": "success",
+      "doc_id": "65e14622-e756-4bd5-9448-d4e0ec154b82"
+    },
+    {
+      "file_name": "doc_15mb.pdf",
+      "file_size_mb": 15.506962776184082,
+      "upload_time": 0.9480040073394775,
+      "ingestion_time": 0.00605320930480957,
+      "total_time": 0.9540846347808838,
+      "chunk_count": 221,
+      "memory_delta_mb": 15.5078125,
+      "status": "success",
+      "doc_id": "50203646-6fcd-48a2-a5db-0a04047b22da"
+    },
+    {
+      "file_name": "doc_20mb.pdf",
+      "file_size_mb": 20.6757755279541,
+      "upload_time": 1.1133899688720703,
+      "ingestion_time": 0.006950855255126953,
+      "total_time": 1.1203672885894775,
+      "chunk_count": 295,
+      "memory_delta_mb": 20.68359375,
+      "status": "success",
+      "doc_id": "fd16beee-9ddb-4877-8a4c-17277b41ee37"
+    },
+    {
+      "file_name": "doc_30mb.pdf",
+      "file_size_mb": 31.012763023376465,
+      "upload_time": 1.6790597438812256,
+      "ingestion_time": 0.010354042053222656,
+      "total_time": 1.6894426345825195,
+      "chunk_count": 442,
+      "memory_delta_mb": 31.015625,
+      "status": "success",
+      "doc_id": "eeb6f39c-f01c-4d81-8be0-d7b3cc084afc"
+    }
+  ],
+  "summary": {
+    "total": 5,
+    "successful": 5,
+    "failed": 0
+  }
+}

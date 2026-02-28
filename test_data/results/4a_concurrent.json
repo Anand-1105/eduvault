@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-03-01T02:19:35.723496",
+  "results": [
+    {
+      "file": "doc_10mb.pdf",
+      "total_time": 1.6855249404907227,
+      "status": "success"
+    },
+    {
+      "file": "doc_10mb.pdf",
+      "total_time": 3.623093843460083,
+      "status": "success"
+    },
+    {
+      "file": "doc_10mb.pdf",
+      "total_time": 3.6386656761169434,
+      "status": "success"
+    },
+    {
+      "file": "doc_10mb.pdf",
+      "total_time": 3.651970863342285,
+      "status": "success"
+    },
+    {
+      "file": "doc_10mb.pdf",
+      "total_time": 3.6535098552703857,
+      "status": "success"
+    }
+  ]
+}

@@ -1,0 +1,1002 @@
+[
+  {
+    "question_number": "1",
+    "question_text": "How do you handle Access Control in your organization for system component 1?",
+    "requirement_ref": "REQ-1001"
+  },
+  {
+    "question_number": "2",
+    "question_text": "How do you handle Incident Response in your organization for system component 2?",
+    "requirement_ref": "REQ-1002"
+  },
+  {
+    "question_number": "3",
+    "question_text": "How do you handle Network Security in your organization for system component 3?",
+    "requirement_ref": "REQ-1003"
+  },
+  {
+    "question_number": "4",
+    "question_text": "How do you handle Physical Security in your organization for system component 4?",
+    "requirement_ref": "REQ-1004"
+  },
+  {
+    "question_number": "5",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 5?",
+    "requirement_ref": "REQ-1005"
+  },
+  {
+    "question_number": "6",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 6?",
+    "requirement_ref": "REQ-1006"
+  },
+  {
+    "question_number": "7",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 7?",
+    "requirement_ref": "REQ-1007"
+  },
+  {
+    "question_number": "8",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 8?",
+    "requirement_ref": "REQ-1008"
+  },
+  {
+    "question_number": "9",
+    "question_text": "How do you handle Employee Training in your organization for system component 9?",
+    "requirement_ref": "REQ-1009"
+  },
+  {
+    "question_number": "10",
+    "question_text": "How do you handle Data Retention in your organization for system component 10?",
+    "requirement_ref": "REQ-1010"
+  },
+  {
+    "question_number": "11",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 11?",
+    "requirement_ref": "REQ-1011"
+  },
+  {
+    "question_number": "12",
+    "question_text": "How do you handle Data Encryption in your organization for system component 12?",
+    "requirement_ref": "REQ-1012"
+  },
+  {
+    "question_number": "13",
+    "question_text": "How do you handle Access Control in your organization for system component 13?",
+    "requirement_ref": "REQ-1013"
+  },
+  {
+    "question_number": "14",
+    "question_text": "How do you handle Incident Response in your organization for system component 14?",
+    "requirement_ref": "REQ-1014"
+  },
+  {
+    "question_number": "15",
+    "question_text": "How do you handle Network Security in your organization for system component 15?",
+    "requirement_ref": "REQ-1015"
+  },
+  {
+    "question_number": "16",
+    "question_text": "How do you handle Physical Security in your organization for system component 16?",
+    "requirement_ref": "REQ-1016"
+  },
+  {
+    "question_number": "17",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 17?",
+    "requirement_ref": "REQ-1017"
+  },
+  {
+    "question_number": "18",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 18?",
+    "requirement_ref": "REQ-1018"
+  },
+  {
+    "question_number": "19",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 19?",
+    "requirement_ref": "REQ-1019"
+  },
+  {
+    "question_number": "20",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 20?",
+    "requirement_ref": "REQ-1020"
+  },
+  {
+    "question_number": "21",
+    "question_text": "How do you handle Employee Training in your organization for system component 21?",
+    "requirement_ref": "REQ-1021"
+  },
+  {
+    "question_number": "22",
+    "question_text": "How do you handle Data Retention in your organization for system component 22?",
+    "requirement_ref": "REQ-1022"
+  },
+  {
+    "question_number": "23",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 23?",
+    "requirement_ref": "REQ-1023"
+  },
+  {
+    "question_number": "24",
+    "question_text": "How do you handle Data Encryption in your organization for system component 24?",
+    "requirement_ref": "REQ-1024"
+  },
+  {
+    "question_number": "25",
+    "question_text": "How do you handle Access Control in your organization for system component 25?",
+    "requirement_ref": "REQ-1025"
+  },
+  {
+    "question_number": "26",
+    "question_text": "How do you handle Incident Response in your organization for system component 26?",
+    "requirement_ref": "REQ-1026"
+  },
+  {
+    "question_number": "27",
+    "question_text": "How do you handle Network Security in your organization for system component 27?",
+    "requirement_ref": "REQ-1027"
+  },
+  {
+    "question_number": "28",
+    "question_text": "How do you handle Physical Security in your organization for system component 28?",
+    "requirement_ref": "REQ-1028"
+  },
+  {
+    "question_number": "29",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 29?",
+    "requirement_ref": "REQ-1029"
+  },
+  {
+    "question_number": "30",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 30?",
+    "requirement_ref": "REQ-1030"
+  },
+  {
+    "question_number": "31",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 31?",
+    "requirement_ref": "REQ-1031"
+  },
+  {
+    "question_number": "32",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 32?",
+    "requirement_ref": "REQ-1032"
+  },
+  {
+    "question_number": "33",
+    "question_text": "How do you handle Employee Training in your organization for system component 33?",
+    "requirement_ref": "REQ-1033"
+  },
+  {
+    "question_number": "34",
+    "question_text": "How do you handle Data Retention in your organization for system component 34?",
+    "requirement_ref": "REQ-1034"
+  },
+  {
+    "question_number": "35",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 35?",
+    "requirement_ref": "REQ-1035"
+  },
+  {
+    "question_number": "36",
+    "question_text": "How do you handle Data Encryption in your organization for system component 36?",
+    "requirement_ref": "REQ-1036"
+  },
+  {
+    "question_number": "37",
+    "question_text": "How do you handle Access Control in your organization for system component 37?",
+    "requirement_ref": "REQ-1037"
+  },
+  {
+    "question_number": "38",
+    "question_text": "How do you handle Incident Response in your organization for system component 38?",
+    "requirement_ref": "REQ-1038"
+  },
+  {
+    "question_number": "39",
+    "question_text": "How do you handle Network Security in your organization for system component 39?",
+    "requirement_ref": "REQ-1039"
+  },
+  {
+    "question_number": "40",
+    "question_text": "How do you handle Physical Security in your organization for system component 40?",
+    "requirement_ref": "REQ-1040"
+  },
+  {
+    "question_number": "41",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 41?",
+    "requirement_ref": "REQ-1041"
+  },
+  {
+    "question_number": "42",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 42?",
+    "requirement_ref": "REQ-1042"
+  },
+  {
+    "question_number": "43",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 43?",
+    "requirement_ref": "REQ-1043"
+  },
+  {
+    "question_number": "44",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 44?",
+    "requirement_ref": "REQ-1044"
+  },
+  {
+    "question_number": "45",
+    "question_text": "How do you handle Employee Training in your organization for system component 45?",
+    "requirement_ref": "REQ-1045"
+  },
+  {
+    "question_number": "46",
+    "question_text": "How do you handle Data Retention in your organization for system component 46?",
+    "requirement_ref": "REQ-1046"
+  },
+  {
+    "question_number": "47",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 47?",
+    "requirement_ref": "REQ-1047"
+  },
+  {
+    "question_number": "48",
+    "question_text": "How do you handle Data Encryption in your organization for system component 48?",
+    "requirement_ref": "REQ-1048"
+  },
+  {
+    "question_number": "49",
+    "question_text": "How do you handle Access Control in your organization for system component 49?",
+    "requirement_ref": "REQ-1049"
+  },
+  {
+    "question_number": "50",
+    "question_text": "How do you handle Incident Response in your organization for system component 50?",
+    "requirement_ref": "REQ-1050"
+  },
+  {
+    "question_number": "51",
+    "question_text": "How do you handle Network Security in your organization for system component 51?",
+    "requirement_ref": "REQ-1051"
+  },
+  {
+    "question_number": "52",
+    "question_text": "How do you handle Physical Security in your organization for system component 52?",
+    "requirement_ref": "REQ-1052"
+  },
+  {
+    "question_number": "53",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 53?",
+    "requirement_ref": "REQ-1053"
+  },
+  {
+    "question_number": "54",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 54?",
+    "requirement_ref": "REQ-1054"
+  },
+  {
+    "question_number": "55",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 55?",
+    "requirement_ref": "REQ-1055"
+  },
+  {
+    "question_number": "56",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 56?",
+    "requirement_ref": "REQ-1056"
+  },
+  {
+    "question_number": "57",
+    "question_text": "How do you handle Employee Training in your organization for system component 57?",
+    "requirement_ref": "REQ-1057"
+  },
+  {
+    "question_number": "58",
+    "question_text": "How do you handle Data Retention in your organization for system component 58?",
+    "requirement_ref": "REQ-1058"
+  },
+  {
+    "question_number": "59",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 59?",
+    "requirement_ref": "REQ-1059"
+  },
+  {
+    "question_number": "60",
+    "question_text": "How do you handle Data Encryption in your organization for system component 60?",
+    "requirement_ref": "REQ-1060"
+  },
+  {
+    "question_number": "61",
+    "question_text": "How do you handle Access Control in your organization for system component 61?",
+    "requirement_ref": "REQ-1061"
+  },
+  {
+    "question_number": "62",
+    "question_text": "How do you handle Incident Response in your organization for system component 62?",
+    "requirement_ref": "REQ-1062"
+  },
+  {
+    "question_number": "63",
+    "question_text": "How do you handle Network Security in your organization for system component 63?",
+    "requirement_ref": "REQ-1063"
+  },
+  {
+    "question_number": "64",
+    "question_text": "How do you handle Physical Security in your organization for system component 64?",
+    "requirement_ref": "REQ-1064"
+  },
+  {
+    "question_number": "65",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 65?",
+    "requirement_ref": "REQ-1065"
+  },
+  {
+    "question_number": "66",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 66?",
+    "requirement_ref": "REQ-1066"
+  },
+  {
+    "question_number": "67",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 67?",
+    "requirement_ref": "REQ-1067"
+  },
+  {
+    "question_number": "68",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 68?",
+    "requirement_ref": "REQ-1068"
+  },
+  {
+    "question_number": "69",
+    "question_text": "How do you handle Employee Training in your organization for system component 69?",
+    "requirement_ref": "REQ-1069"
+  },
+  {
+    "question_number": "70",
+    "question_text": "How do you handle Data Retention in your organization for system component 70?",
+    "requirement_ref": "REQ-1070"
+  },
+  {
+    "question_number": "71",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 71?",
+    "requirement_ref": "REQ-1071"
+  },
+  {
+    "question_number": "72",
+    "question_text": "How do you handle Data Encryption in your organization for system component 72?",
+    "requirement_ref": "REQ-1072"
+  },
+  {
+    "question_number": "73",
+    "question_text": "How do you handle Access Control in your organization for system component 73?",
+    "requirement_ref": "REQ-1073"
+  },
+  {
+    "question_number": "74",
+    "question_text": "How do you handle Incident Response in your organization for system component 74?",
+    "requirement_ref": "REQ-1074"
+  },
+  {
+    "question_number": "75",
+    "question_text": "How do you handle Network Security in your organization for system component 75?",
+    "requirement_ref": "REQ-1075"
+  },
+  {
+    "question_number": "76",
+    "question_text": "How do you handle Physical Security in your organization for system component 76?",
+    "requirement_ref": "REQ-1076"
+  },
+  {
+    "question_number": "77",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 77?",
+    "requirement_ref": "REQ-1077"
+  },
+  {
+    "question_number": "78",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 78?",
+    "requirement_ref": "REQ-1078"
+  },
+  {
+    "question_number": "79",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 79?",
+    "requirement_ref": "REQ-1079"
+  },
+  {
+    "question_number": "80",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 80?",
+    "requirement_ref": "REQ-1080"
+  },
+  {
+    "question_number": "81",
+    "question_text": "How do you handle Employee Training in your organization for system component 81?",
+    "requirement_ref": "REQ-1081"
+  },
+  {
+    "question_number": "82",
+    "question_text": "How do you handle Data Retention in your organization for system component 82?",
+    "requirement_ref": "REQ-1082"
+  },
+  {
+    "question_number": "83",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 83?",
+    "requirement_ref": "REQ-1083"
+  },
+  {
+    "question_number": "84",
+    "question_text": "How do you handle Data Encryption in your organization for system component 84?",
+    "requirement_ref": "REQ-1084"
+  },
+  {
+    "question_number": "85",
+    "question_text": "How do you handle Access Control in your organization for system component 85?",
+    "requirement_ref": "REQ-1085"
+  },
+  {
+    "question_number": "86",
+    "question_text": "How do you handle Incident Response in your organization for system component 86?",
+    "requirement_ref": "REQ-1086"
+  },
+  {
+    "question_number": "87",
+    "question_text": "How do you handle Network Security in your organization for system component 87?",
+    "requirement_ref": "REQ-1087"
+  },
+  {
+    "question_number": "88",
+    "question_text": "How do you handle Physical Security in your organization for system component 88?",
+    "requirement_ref": "REQ-1088"
+  },
+  {
+    "question_number": "89",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 89?",
+    "requirement_ref": "REQ-1089"
+  },
+  {
+    "question_number": "90",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 90?",
+    "requirement_ref": "REQ-1090"
+  },
+  {
+    "question_number": "91",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 91?",
+    "requirement_ref": "REQ-1091"
+  },
+  {
+    "question_number": "92",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 92?",
+    "requirement_ref": "REQ-1092"
+  },
+  {
+    "question_number": "93",
+    "question_text": "How do you handle Employee Training in your organization for system component 93?",
+    "requirement_ref": "REQ-1093"
+  },
+  {
+    "question_number": "94",
+    "question_text": "How do you handle Data Retention in your organization for system component 94?",
+    "requirement_ref": "REQ-1094"
+  },
+  {
+    "question_number": "95",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 95?",
+    "requirement_ref": "REQ-1095"
+  },
+  {
+    "question_number": "96",
+    "question_text": "How do you handle Data Encryption in your organization for system component 96?",
+    "requirement_ref": "REQ-1096"
+  },
+  {
+    "question_number": "97",
+    "question_text": "How do you handle Access Control in your organization for system component 97?",
+    "requirement_ref": "REQ-1097"
+  },
+  {
+    "question_number": "98",
+    "question_text": "How do you handle Incident Response in your organization for system component 98?",
+    "requirement_ref": "REQ-1098"
+  },
+  {
+    "question_number": "99",
+    "question_text": "How do you handle Network Security in your organization for system component 99?",
+    "requirement_ref": "REQ-1099"
+  },
+  {
+    "question_number": "100",
+    "question_text": "How do you handle Physical Security in your organization for system component 100?",
+    "requirement_ref": "REQ-1100"
+  },
+  {
+    "question_number": "101",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 101?",
+    "requirement_ref": "REQ-1101"
+  },
+  {
+    "question_number": "102",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 102?",
+    "requirement_ref": "REQ-1102"
+  },
+  {
+    "question_number": "103",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 103?",
+    "requirement_ref": "REQ-1103"
+  },
+  {
+    "question_number": "104",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 104?",
+    "requirement_ref": "REQ-1104"
+  },
+  {
+    "question_number": "105",
+    "question_text": "How do you handle Employee Training in your organization for system component 105?",
+    "requirement_ref": "REQ-1105"
+  },
+  {
+    "question_number": "106",
+    "question_text": "How do you handle Data Retention in your organization for system component 106?",
+    "requirement_ref": "REQ-1106"
+  },
+  {
+    "question_number": "107",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 107?",
+    "requirement_ref": "REQ-1107"
+  },
+  {
+    "question_number": "108",
+    "question_text": "How do you handle Data Encryption in your organization for system component 108?",
+    "requirement_ref": "REQ-1108"
+  },
+  {
+    "question_number": "109",
+    "question_text": "How do you handle Access Control in your organization for system component 109?",
+    "requirement_ref": "REQ-1109"
+  },
+  {
+    "question_number": "110",
+    "question_text": "How do you handle Incident Response in your organization for system component 110?",
+    "requirement_ref": "REQ-1110"
+  },
+  {
+    "question_number": "111",
+    "question_text": "How do you handle Network Security in your organization for system component 111?",
+    "requirement_ref": "REQ-1111"
+  },
+  {
+    "question_number": "112",
+    "question_text": "How do you handle Physical Security in your organization for system component 112?",
+    "requirement_ref": "REQ-1112"
+  },
+  {
+    "question_number": "113",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 113?",
+    "requirement_ref": "REQ-1113"
+  },
+  {
+    "question_number": "114",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 114?",
+    "requirement_ref": "REQ-1114"
+  },
+  {
+    "question_number": "115",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 115?",
+    "requirement_ref": "REQ-1115"
+  },
+  {
+    "question_number": "116",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 116?",
+    "requirement_ref": "REQ-1116"
+  },
+  {
+    "question_number": "117",
+    "question_text": "How do you handle Employee Training in your organization for system component 117?",
+    "requirement_ref": "REQ-1117"
+  },
+  {
+    "question_number": "118",
+    "question_text": "How do you handle Data Retention in your organization for system component 118?",
+    "requirement_ref": "REQ-1118"
+  },
+  {
+    "question_number": "119",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 119?",
+    "requirement_ref": "REQ-1119"
+  },
+  {
+    "question_number": "120",
+    "question_text": "How do you handle Data Encryption in your organization for system component 120?",
+    "requirement_ref": "REQ-1120"
+  },
+  {
+    "question_number": "121",
+    "question_text": "How do you handle Access Control in your organization for system component 121?",
+    "requirement_ref": "REQ-1121"
+  },
+  {
+    "question_number": "122",
+    "question_text": "How do you handle Incident Response in your organization for system component 122?",
+    "requirement_ref": "REQ-1122"
+  },
+  {
+    "question_number": "123",
+    "question_text": "How do you handle Network Security in your organization for system component 123?",
+    "requirement_ref": "REQ-1123"
+  },
+  {
+    "question_number": "124",
+    "question_text": "How do you handle Physical Security in your organization for system component 124?",
+    "requirement_ref": "REQ-1124"
+  },
+  {
+    "question_number": "125",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 125?",
+    "requirement_ref": "REQ-1125"
+  },
+  {
+    "question_number": "126",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 126?",
+    "requirement_ref": "REQ-1126"
+  },
+  {
+    "question_number": "127",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 127?",
+    "requirement_ref": "REQ-1127"
+  },
+  {
+    "question_number": "128",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 128?",
+    "requirement_ref": "REQ-1128"
+  },
+  {
+    "question_number": "129",
+    "question_text": "How do you handle Employee Training in your organization for system component 129?",
+    "requirement_ref": "REQ-1129"
+  },
+  {
+    "question_number": "130",
+    "question_text": "How do you handle Data Retention in your organization for system component 130?",
+    "requirement_ref": "REQ-1130"
+  },
+  {
+    "question_number": "131",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 131?",
+    "requirement_ref": "REQ-1131"
+  },
+  {
+    "question_number": "132",
+    "question_text": "How do you handle Data Encryption in your organization for system component 132?",
+    "requirement_ref": "REQ-1132"
+  },
+  {
+    "question_number": "133",
+    "question_text": "How do you handle Access Control in your organization for system component 133?",
+    "requirement_ref": "REQ-1133"
+  },
+  {
+    "question_number": "134",
+    "question_text": "How do you handle Incident Response in your organization for system component 134?",
+    "requirement_ref": "REQ-1134"
+  },
+  {
+    "question_number": "135",
+    "question_text": "How do you handle Network Security in your organization for system component 135?",
+    "requirement_ref": "REQ-1135"
+  },
+  {
+    "question_number": "136",
+    "question_text": "How do you handle Physical Security in your organization for system component 136?",
+    "requirement_ref": "REQ-1136"
+  },
+  {
+    "question_number": "137",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 137?",
+    "requirement_ref": "REQ-1137"
+  },
+  {
+    "question_number": "138",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 138?",
+    "requirement_ref": "REQ-1138"
+  },
+  {
+    "question_number": "139",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 139?",
+    "requirement_ref": "REQ-1139"
+  },
+  {
+    "question_number": "140",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 140?",
+    "requirement_ref": "REQ-1140"
+  },
+  {
+    "question_number": "141",
+    "question_text": "How do you handle Employee Training in your organization for system component 141?",
+    "requirement_ref": "REQ-1141"
+  },
+  {
+    "question_number": "142",
+    "question_text": "How do you handle Data Retention in your organization for system component 142?",
+    "requirement_ref": "REQ-1142"
+  },
+  {
+    "question_number": "143",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 143?",
+    "requirement_ref": "REQ-1143"
+  },
+  {
+    "question_number": "144",
+    "question_text": "How do you handle Data Encryption in your organization for system component 144?",
+    "requirement_ref": "REQ-1144"
+  },
+  {
+    "question_number": "145",
+    "question_text": "How do you handle Access Control in your organization for system component 145?",
+    "requirement_ref": "REQ-1145"
+  },
+  {
+    "question_number": "146",
+    "question_text": "How do you handle Incident Response in your organization for system component 146?",
+    "requirement_ref": "REQ-1146"
+  },
+  {
+    "question_number": "147",
+    "question_text": "How do you handle Network Security in your organization for system component 147?",
+    "requirement_ref": "REQ-1147"
+  },
+  {
+    "question_number": "148",
+    "question_text": "How do you handle Physical Security in your organization for system component 148?",
+    "requirement_ref": "REQ-1148"
+  },
+  {
+    "question_number": "149",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 149?",
+    "requirement_ref": "REQ-1149"
+  },
+  {
+    "question_number": "150",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 150?",
+    "requirement_ref": "REQ-1150"
+  },
+  {
+    "question_number": "151",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 151?",
+    "requirement_ref": "REQ-1151"
+  },
+  {
+    "question_number": "152",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 152?",
+    "requirement_ref": "REQ-1152"
+  },
+  {
+    "question_number": "153",
+    "question_text": "How do you handle Employee Training in your organization for system component 153?",
+    "requirement_ref": "REQ-1153"
+  },
+  {
+    "question_number": "154",
+    "question_text": "How do you handle Data Retention in your organization for system component 154?",
+    "requirement_ref": "REQ-1154"
+  },
+  {
+    "question_number": "155",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 155?",
+    "requirement_ref": "REQ-1155"
+  },
+  {
+    "question_number": "156",
+    "question_text": "How do you handle Data Encryption in your organization for system component 156?",
+    "requirement_ref": "REQ-1156"
+  },
+  {
+    "question_number": "157",
+    "question_text": "How do you handle Access Control in your organization for system component 157?",
+    "requirement_ref": "REQ-1157"
+  },
+  {
+    "question_number": "158",
+    "question_text": "How do you handle Incident Response in your organization for system component 158?",
+    "requirement_ref": "REQ-1158"
+  },
+  {
+    "question_number": "159",
+    "question_text": "How do you handle Network Security in your organization for system component 159?",
+    "requirement_ref": "REQ-1159"
+  },
+  {
+    "question_number": "160",
+    "question_text": "How do you handle Physical Security in your organization for system component 160?",
+    "requirement_ref": "REQ-1160"
+  },
+  {
+    "question_number": "161",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 161?",
+    "requirement_ref": "REQ-1161"
+  },
+  {
+    "question_number": "162",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 162?",
+    "requirement_ref": "REQ-1162"
+  },
+  {
+    "question_number": "163",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 163?",
+    "requirement_ref": "REQ-1163"
+  },
+  {
+    "question_number": "164",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 164?",
+    "requirement_ref": "REQ-1164"
+  },
+  {
+    "question_number": "165",
+    "question_text": "How do you handle Employee Training in your organization for system component 165?",
+    "requirement_ref": "REQ-1165"
+  },
+  {
+    "question_number": "166",
+    "question_text": "How do you handle Data Retention in your organization for system component 166?",
+    "requirement_ref": "REQ-1166"
+  },
+  {
+    "question_number": "167",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 167?",
+    "requirement_ref": "REQ-1167"
+  },
+  {
+    "question_number": "168",
+    "question_text": "How do you handle Data Encryption in your organization for system component 168?",
+    "requirement_ref": "REQ-1168"
+  },
+  {
+    "question_number": "169",
+    "question_text": "How do you handle Access Control in your organization for system component 169?",
+    "requirement_ref": "REQ-1169"
+  },
+  {
+    "question_number": "170",
+    "question_text": "How do you handle Incident Response in your organization for system component 170?",
+    "requirement_ref": "REQ-1170"
+  },
+  {
+    "question_number": "171",
+    "question_text": "How do you handle Network Security in your organization for system component 171?",
+    "requirement_ref": "REQ-1171"
+  },
+  {
+    "question_number": "172",
+    "question_text": "How do you handle Physical Security in your organization for system component 172?",
+    "requirement_ref": "REQ-1172"
+  },
+  {
+    "question_number": "173",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 173?",
+    "requirement_ref": "REQ-1173"
+  },
+  {
+    "question_number": "174",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 174?",
+    "requirement_ref": "REQ-1174"
+  },
+  {
+    "question_number": "175",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 175?",
+    "requirement_ref": "REQ-1175"
+  },
+  {
+    "question_number": "176",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 176?",
+    "requirement_ref": "REQ-1176"
+  },
+  {
+    "question_number": "177",
+    "question_text": "How do you handle Employee Training in your organization for system component 177?",
+    "requirement_ref": "REQ-1177"
+  },
+  {
+    "question_number": "178",
+    "question_text": "How do you handle Data Retention in your organization for system component 178?",
+    "requirement_ref": "REQ-1178"
+  },
+  {
+    "question_number": "179",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 179?",
+    "requirement_ref": "REQ-1179"
+  },
+  {
+    "question_number": "180",
+    "question_text": "How do you handle Data Encryption in your organization for system component 180?",
+    "requirement_ref": "REQ-1180"
+  },
+  {
+    "question_number": "181",
+    "question_text": "How do you handle Access Control in your organization for system component 181?",
+    "requirement_ref": "REQ-1181"
+  },
+  {
+    "question_number": "182",
+    "question_text": "How do you handle Incident Response in your organization for system component 182?",
+    "requirement_ref": "REQ-1182"
+  },
+  {
+    "question_number": "183",
+    "question_text": "How do you handle Network Security in your organization for system component 183?",
+    "requirement_ref": "REQ-1183"
+  },
+  {
+    "question_number": "184",
+    "question_text": "How do you handle Physical Security in your organization for system component 184?",
+    "requirement_ref": "REQ-1184"
+  },
+  {
+    "question_number": "185",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 185?",
+    "requirement_ref": "REQ-1185"
+  },
+  {
+    "question_number": "186",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 186?",
+    "requirement_ref": "REQ-1186"
+  },
+  {
+    "question_number": "187",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 187?",
+    "requirement_ref": "REQ-1187"
+  },
+  {
+    "question_number": "188",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 188?",
+    "requirement_ref": "REQ-1188"
+  },
+  {
+    "question_number": "189",
+    "question_text": "How do you handle Employee Training in your organization for system component 189?",
+    "requirement_ref": "REQ-1189"
+  },
+  {
+    "question_number": "190",
+    "question_text": "How do you handle Data Retention in your organization for system component 190?",
+    "requirement_ref": "REQ-1190"
+  },
+  {
+    "question_number": "191",
+    "question_text": "How do you handle Privacy Policy in your organization for system component 191?",
+    "requirement_ref": "REQ-1191"
+  },
+  {
+    "question_number": "192",
+    "question_text": "How do you handle Data Encryption in your organization for system component 192?",
+    "requirement_ref": "REQ-1192"
+  },
+  {
+    "question_number": "193",
+    "question_text": "How do you handle Access Control in your organization for system component 193?",
+    "requirement_ref": "REQ-1193"
+  },
+  {
+    "question_number": "194",
+    "question_text": "How do you handle Incident Response in your organization for system component 194?",
+    "requirement_ref": "REQ-1194"
+  },
+  {
+    "question_number": "195",
+    "question_text": "How do you handle Network Security in your organization for system component 195?",
+    "requirement_ref": "REQ-1195"
+  },
+  {
+    "question_number": "196",
+    "question_text": "How do you handle Physical Security in your organization for system component 196?",
+    "requirement_ref": "REQ-1196"
+  },
+  {
+    "question_number": "197",
+    "question_text": "How do you handle Compliance & Audit in your organization for system component 197?",
+    "requirement_ref": "REQ-1197"
+  },
+  {
+    "question_number": "198",
+    "question_text": "How do you handle Third-party Risk in your organization for system component 198?",
+    "requirement_ref": "REQ-1198"
+  },
+  {
+    "question_number": "199",
+    "question_text": "How do you handle Disaster Recovery in your organization for system component 199?",
+    "requirement_ref": "REQ-1199"
+  },
+  {
+    "question_number": "200",
+    "question_text": "How do you handle Vulnerability Management in your organization for system component 200?",
+    "requirement_ref": "REQ-1200"
+  }
+]

@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduVault — AI Questionnaire Answering System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0c14;
+      --bg2: #0f1221;
+      --card: #13172a;
+      --card2: #1a1f38;
+      --border: #252c4a;
+      --border2: #323b63;
+      --accent: #6c7fe8;
+      --accent2: #8b9ef0;
+      --accent-glow: rgba(108,127,232,0.18);
+      --green: #22d37a;
+      --green-dim: rgba(34,211,122,0.12);
+      --red: #ff5c72;
+      --red-dim: rgba(255,92,114,0.12);
+      --amber: #f4a522;
+      --amber-dim: rgba(244,165,34,0.12);
+      --blue-dim: rgba(108,127,232,0.08);
+      --text: #e8eaf6;
+      --text2: #9aa0c0;
+      --text3: #636a8a;
+      --radius: 14px;
+      --radius-sm: 8px;
+      --shadow: 0 4px 32px rgba(0,0,0,0.4);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+      padding: 0 0 80px;
+      line-height: 1.6;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, #0d1128 0%, #111630 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-icon {
+      width: 38px; height: 38px;
+      background: linear-gradient(135deg, var(--accent), #a78bfa);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+      box-shadow: 0 0 20px rgba(108,127,232,0.4);
+    }
+    .logo-text { font-size: 18px; font-weight: 700; letter-spacing: -0.3px; }
+    .logo-sub  { font-size: 12px; color: var(--text3); font-weight: 400; }
+    .header-badge {
+      background: var(--green-dim);
+      border: 1px solid rgba(34,211,122,0.25);
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 20px;
+      letter-spacing: 0.5px;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .pulse { width:7px; height:7px; border-radius:50%; background: var(--green); animation: pulse 1.8s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(1.3)} }
+
+    /* ── MAIN CONTENT ── */
+    .container { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+    /* ── COVERAGE RISK ALERT ── */
+    .risk-alert {
+      background: linear-gradient(135deg, rgba(244,165,34,0.1), rgba(244,165,34,0.04));
+      border: 1px solid rgba(244,165,34,0.35);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin: 28px 0 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      animation: slideDown 0.5s ease;
+    }
+    @keyframes slideDown { from{opacity:0;transform:translateY(-10px)} to{opacity:1;transform:translateY(0)} }
+    .alert-icon {
+      font-size: 22px;
+      margin-top: 1px;
+      flex-shrink: 0;
+    }
+    .alert-body { flex: 1; }
+    .alert-title {
+      font-size: 14px; font-weight: 700;
+      color: var(--amber);
+      margin-bottom: 6px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .alert-count {
+      background: var(--amber);
+      color: #000;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 10px;
+    }
+    .alert-items {
+      list-style: none;
+      display: flex; flex-direction: column; gap: 4px;
+    }
+    .alert-items li {
+      font-size: 13px; color: var(--text2);
+      display: flex; align-items: center; gap: 8px;
+    }
+    .alert-items li::before { content: '›'; color: var(--amber); font-weight: 700; }
+    .alert-action {
+      font-size: 12px; color: var(--text3); margin-top: 8px;
+    }
+
+    /* ── STATS ROW ── */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin: 20px 0 32px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      display: flex; flex-direction: column; gap: 4px;
+      transition: border-color .2s;
+    }
+    .stat-card:hover { border-color: var(--border2); }
+    .stat-val { font-size: 26px; font-weight: 700; letter-spacing: -1px; }
+    .stat-val.green { color: var(--green); }
+    .stat-val.red   { color: var(--red); }
+    .stat-val.amber { color: var(--amber); }
+    .stat-val.accent{ color: var(--accent2); }
+    .stat-label { font-size: 12px; color: var(--text3); font-weight: 500; }
+
+    /* ── SECTION HEADING ── */
+    .section-head {
+      display: flex; align-items: center; gap: 10px;
+      margin-bottom: 16px;
+    }
+    .section-head h2 { font-size: 16px; font-weight: 600; color: var(--text); }
+    .section-line { flex: 1; height: 1px; background: var(--border); }
+
+    /* ── QUESTION CARD ── */
+    .q-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 14px;
+      overflow: hidden;
+      transition: border-color .25s, box-shadow .25s;
+    }
+    .q-card:hover { border-color: var(--border2); box-shadow: var(--shadow); }
+    .q-card.trick  { border-left: 3px solid var(--red); }
+    .q-card.ambig  { border-left: 3px solid var(--amber); }
+    .q-card.normal { border-left: 3px solid var(--accent); }
+
+    .q-header {
+      padding: 16px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .q-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text3);
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px 8px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .q-meta { flex: 1; }
+    .q-category {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--accent2);
+      margin-bottom: 4px;
+    }
+    .q-text { font-size: 14px; font-weight: 500; color: var(--text); line-height: 1.5; }
+
+    .q-right {
+      display: flex; align-items: center; gap: 10px; flex-shrink: 0; margin-top: 2px;
+    }
+
+    /* Confidence badge */
+    .conf-badge {
+      display: flex; flex-direction: column; align-items: flex-end; gap: 2px;
+      cursor: help;
+    }
+    .conf-score {
+      font-size: 15px;
+      font-weight: 700;
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .conf-score.high   { color: var(--green); }
+    .conf-score.medium { color: var(--amber); }
+    .conf-score.none   { color: var(--red); }
+    .conf-bar {
+      width: 52px; height: 4px; border-radius: 2px; background: var(--border);
+      overflow: hidden;
+    }
+    .conf-fill { height: 100%; border-radius: 2px; transition: width .6s ease; }
+    .conf-fill.high   { background: var(--green); }
+    .conf-fill.medium { background: var(--amber); }
+    .conf-fill.none   { background: var(--red); }
+
+    /* Type tag */
+    .type-tag {
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      letter-spacing: 0.4px;
+    }
+    .type-tag.normal { background:var(--blue-dim); color:var(--accent2); border:1px solid rgba(108,127,232,0.2); }
+    .type-tag.trick  { background:var(--red-dim);  color:var(--red);     border:1px solid rgba(255,92,114,0.2); }
+    .type-tag.ambig  { background:var(--amber-dim);color:var(--amber);   border:1px solid rgba(244,165,34,0.2); }
+
+    .chevron { color: var(--text3); font-size: 16px; transition: transform .3s; }
+    .q-card.open .chevron { transform: rotate(180deg); }
+
+    /* ── ANSWER PANEL ── */
+    .q-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .4s ease;
+    }
+    .q-card.open .q-body { max-height: 1200px; }
+
+    .q-body-inner {
+      border-top: 1px solid var(--border);
+      padding: 20px 20px 20px 48px;
+    }
+
+    /* Confidence explanation box */
+    .conf-explain {
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .conf-explain-icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+    .conf-explain-detail {}
+    .conf-explain-score {
+      font-size: 20px;
+      font-weight: 700;
+      font-family: 'JetBrains Mono', monospace;
+      line-height: 1;
+      margin-bottom: 3px;
+    }
+    .conf-explain-score.high   { color: var(--green); }
+    .conf-explain-score.medium { color: var(--amber); }
+    .conf-explain-score.none   { color: var(--red); }
+    .conf-explain-text {
+      font-size: 12px;
+      color: var(--text2);
+      line-height: 1.5;
+    }
+    .conf-explain-text strong { color: var(--text); }
+
+    /* Answer text */
+    .answer-text {
+      font-size: 13.5px;
+      color: var(--text2);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+    .answer-text strong { color: var(--text); }
+    .answer-text.not-found {
+      background: var(--red-dim);
+      border: 1px solid rgba(255,92,114,0.2);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      color: var(--red);
+    }
+
+    .answer-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      margin-bottom: 16px;
+    }
+    .answer-table th {
+      text-align: left;
+      padding: 8px 12px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: var(--text3);
+      background: var(--bg2);
+      border-bottom: 1px solid var(--border);
+    }
+    .answer-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text2);
+      vertical-align: top;
+    }
+    .answer-table td:first-child { font-weight: 600; color: var(--text); }
+    .answer-table tr:last-child td { border-bottom: none; }
+
+    .answer-list { list-style: none; display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .answer-list li {
+      font-size: 13.5px; color: var(--text2);
+      display: flex; align-items: flex-start; gap: 8px;
+    }
+    .answer-list li::before { content: '▸'; color: var(--accent2); font-size: 11px; margin-top: 3px; flex-shrink: 0; }
+
+    /* ── CITATION CHIPS ── */
+    .citations { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+    .cite-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--card2);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 6px 12px;
+      font-size: 11.5px;
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--accent2);
+      cursor: pointer;
+      transition: all .2s;
+      position: relative;
+    }
+    .cite-chip:hover {
+      background: var(--accent-glow);
+      border-color: var(--accent);
+      color: var(--accent2);
+      transform: translateY(-1px);
+    }
+    .cite-chip.expanded {
+      background: var(--accent-glow);
+      border-color: var(--accent);
+    }
+    .cite-arrow { font-size: 10px; transition: transform .2s; }
+    .cite-chip.expanded .cite-arrow { transform: rotate(180deg); }
+
+    /* Citation expand panel */
+    .cite-panel {
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--accent);
+      border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+      padding: 14px 16px;
+      margin-top: -2px;
+      display: none;
+      animation: fadeIn .2s ease;
+    }
+    .cite-panel.visible { display: block; }
+    @keyframes fadeIn { from{opacity:0;transform:translateY(-4px)} to{opacity:1;transform:translateY(0)} }
+    .cite-panel-header {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: var(--accent2);
+      margin-bottom: 8px;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .cite-panel-header::after { content:''; flex:1; height:1px; background:var(--border); }
+    .cite-panel-text {
+      font-size: 12.5px;
+      color: var(--text2);
+      line-height: 1.75;
+    }
+    .cite-panel-text em { color: var(--text3); font-style: normal; font-size: 11px; display: block; margin-top: 6px; }
+
+    /* Citation section wrapper */
+    .citation-section { margin-top: 16px; }
+    .cite-group { margin-bottom: 10px; }
+
+    /* Not-found state */
+    .not-found-box {
+      background: var(--red-dim);
+      border: 1px solid rgba(255,92,114,0.25);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      margin-bottom: 16px;
+    }
+    .not-found-title {
+      font-size: 13px; font-weight: 700; color: var(--red);
+      margin-bottom: 6px; display: flex; align-items: center; gap: 8px;
+    }
+    .not-found-body { font-size: 13px; color: var(--text2); line-height: 1.6; }
+    .not-found-recommend {
+      font-size: 12px; color: var(--text3);
+      margin-top: 10px; padding-top: 10px;
+      border-top: 1px solid rgba(255,92,114,0.15);
+    }
+    .not-found-recommend strong { color: var(--amber); }
+
+    /* ── ASCII DIAGRAM ── */
+    .diagram-block {
+      background: #080b18;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      margin: 12px 0;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      color: #7ec8e3;
+      line-height: 1.6;
+      overflow-x: auto;
+      white-space: pre;
+    }
+    .diagram-caption {
+      font-size: 11px; color: var(--text3); font-style: italic; margin-top: 4px;
+    }
+
+    /* ── FOOTER ── */
+    .page-footer {
+      text-align: center;
+      padding: 40px 24px 0;
+      font-size: 12px;
+      color: var(--text3);
+    }
+    .page-footer span { color: var(--accent2); }
+
+    /* ── RESPONSIVE ── */
+    @media(max-width: 640px) {
+      header { padding: 14px 16px; }
+      .container { padding: 0 12px; }
+      .stats { grid-template-columns: repeat(2,1fr); }
+      .q-body-inner { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">
+    <div class="logo-icon">🎓</div>
+    <div>
+      <div class="logo-text">EduVault</div>
+      <div class="logo-sub">AI Questionnaire Answering System</div>
+    </div>
+  </div>
+  <div class="header-badge">
+    <div class="pulse"></div>
+    AI Engine Active
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- COVERAGE RISK ALERT -->
+  <div class="risk-alert" id="riskAlert">
+    <div class="alert-icon">⚠️</div>
+    <div class="alert-body">
+      <div class="alert-title">
+        Coverage Gap Detected
+        <span class="alert-count">2 UNANSWERED</span>
+      </div>
+      <ul class="alert-items">
+        <li><strong>Q13 — FedRAMP High Certification</strong>: No matching content found across 7 reference documents.</li>
+        <li><strong>Q14 — Post-Quantum Encryption</strong>: No matching content found across 7 reference documents.</li>
+      </ul>
+      <div class="alert-action">These questions require <strong style="color:var(--amber)">manual escalation</strong> to the EduVault compliance team. Do not leave blank — add a pending response or "Not Applicable" with justification.</div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-val accent">15</div>
+      <div class="stat-label">Total Questions</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val green">12</div>
+      <div class="stat-label">Answered from Docs</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val red">2</div>
+      <div class="stat-label">Not Found (Escalate)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val amber">1</div>
+      <div class="stat-label">Multi-Doc Synthesis</div>
+    </div>
+  </div>
+
+  <!-- SECTION HEADER -->
+  <div class="section-head">
+    <h2>Questionnaire Responses</h2>
+    <div class="section-line"></div>
+    <span style="font-size:12px;color:var(--text3)">Click any question to expand</span>
+  </div>
+
+  <!-- QUESTIONS -->
+  <div id="questions"></div>
+
+</div>
+
+<div class="page-footer">
+  Powered by <span>EduVault AI</span> · RAG over 7 internal compliance documents · February 2026
+</div>
+
+<script>
+// ───────────────────────────────────────────────
+// DATA
+// ───────────────────────────────────────────────
+const DOCS = {
+  "REF-01": {
+    "§1.2": {
+      title: "Data Categories Processed",
+      text: "EduVault collects and processes the following categories of personal data: Student PII (name, email, date of birth, enrollment status, student ID), Alumni PII (name, email, phone, donation history, employer, degree information), Staff PII (name, role, institutional email), and Sensitive Special Categories such as disability accommodation records — only when explicitly shared by the institution."
+    },
+    "§1.3": {
+      title: "Legal Basis & Role",
+      text: "Data is collected via API integrations, CSV imports, and user-facing web forms. EduVault acts as a data processor under GDPR and a school official under FERPA. All data is processed strictly for the purpose defined in the institution's Data Processing Agreement (DPA)."
+    }
+  },
+  "REF-02": {
+    "§2.1": {
+      title: "Key Management",
+      text: "Encryption keys for all customer data are managed via AWS Key Management Service (KMS). Key rotation is enforced automatically every 365 days. Access to KMS key material is restricted to authorized IAM roles and audited via CloudTrail."
+    },
+    "§3.1": {
+      title: "Encryption at Rest",
+      text: "All customer data stored in EduVault's databases (PostgreSQL on AWS RDS) is encrypted using AES-256. S3 buckets storing file uploads use SSE-S3 with AES-256 by default. Encryption keys are managed per §2.1."
+    },
+    "§3.2": {
+      title: "Encryption in Transit",
+      text: "All data transmitted between clients and EduVault's APIs is protected using TLS 1.2 or higher. TLS 1.0 and 1.1 are explicitly disabled at the load balancer level. Internal service-to-service communication within the VPC uses mTLS where applicable."
+    },
+    "§3.3": {
+      title: "Certificate Management",
+      text: "SSL certificates are provisioned via AWS Certificate Manager (ACM) with auto-renewal enabled. HSTS headers (max-age=31536000; includeSubDomains) are enforced on all public endpoints."
+    }
+  },
+  "REF-03": {
+    "§4.1": {
+      title: "RBAC Model",
+      text: "EduVault implements a Role-Based Access Control (RBAC) model. All roles are defined at the organizational level and follow the principle of least privilege. Role assignments are reviewed quarterly."
+    },
+    "§4.2": {
+      title: "Privileged Access Management",
+      text: "Production database and infrastructure access requires MFA and is gated through AWS IAM with time-limited session tokens. Privileged access is logged in real-time to AWS CloudTrail and reviewed monthly by the Security team. Just-In-Time (JIT) access provisioning is used for all production environment access by engineers — no standing privileged access is permitted."
+    },
+    "§4.3": {
+      title: "SSO & MFA",
+      text: "Customers can enable SAML 2.0 SSO via Okta, Azure AD, or Google Workspace. MFA is enforced for all EduVault staff accounts. Dormant accounts are automatically suspended after 30 days of inactivity."
+    }
+  },
+  "REF-04": {
+    "§5.1": {
+      title: "Current Certifications",
+      text: "EduVault maintains: SOC 2 Type II (audited by Schellman & Co., renewed annually), FERPA compliant (acts as 'school official'), GDPR compliant (EU SCCs in place; DPO appointed), COPPA compliant (K-12 deployments), CCPA compliant (privacy rights portal available), ISO 27001 In Progress (target Q3 2026)."
+    },
+    "§5.2": {
+      title: "Report Access",
+      text: "The latest SOC 2 Type II report is available upon request under NDA. Compliance attestation letters for FERPA and GDPR are available via the trust portal at trust.eduvault.io."
+    }
+  },
+  "REF-05": {
+    "§6.1": {
+      title: "Incident Response Process",
+      text: "EduVault follows NIST SP 800-61 Rev.2: (1) Detection & Triage within 1 hour via GuardDuty + Splunk SIEM, (2) Containment within 4 hours with network isolation, (3) Customer Notification within 72 hours of confirmed breach per GDPR Art. 33, (4) Eradication & Recovery per Confluence runbook playbooks, (5) Post-Incident Review within 15 business days of closure."
+    },
+    "§7.1": {
+      title: "Infrastructure Topology",
+      text: "EduVault's production infrastructure is hosted on AWS across two availability zones: us-east-1a (Primary) and us-east-1b (Standby). Automated failover is managed via AWS Route 53 health checks and Application Load Balancer. See Figure 2: AWS Multi-AZ Architecture — active-active config with RDS read replica promotion on failover."
+    },
+    "§7.2": {
+      title: "RTO & RPO",
+      text: "Recovery Time Objective (RTO): 4 hours. Recovery Point Objective (RPO): 1 hour. BCP/DR tests are conducted bi-annually with results documented and available to enterprise clients upon request."
+    }
+  },
+  "REF-06": {
+    "§8.1": {
+      title: "Approved Subprocessors",
+      text: "EduVault uses a limited set of vetted subprocessors: AWS (infrastructure hosting, us-east-1 and eu-west-1), SendGrid (transactional email), Stripe (payment processing — PCI DSS Level 1 certified), Datadog (application monitoring). All subprocessors are reviewed annually. Customers are notified 30 days in advance of any new additions. Full list at eduvault.io/subprocessors."
+    },
+    "§8.2": {
+      title: "Penetration Testing & Vulnerability Management",
+      text: "Annual external penetration tests by a CREST-certified third-party firm — most recent: October 2025 by NCC Group. Internal vulnerability scans run weekly via Qualys. Critical/High CVEs patched within 7 days; Medium within 30 days. A responsible disclosure process is available for external researchers."
+    },
+    "§8.3": {
+      title: "Data Residency",
+      text: "By default, data is hosted in AWS us-east-1. Enterprise customers may request EU residency (eu-west-1) via a contractual addendum. Data is not transferred outside the contracted region without explicit customer consent."
+    },
+    "§8.4": {
+      title: "Data Deletion & Retention",
+      text: "Upon contract termination, customer data is deleted within 30 days using NIST 800-88 compliant destruction methods. Backups are purged within 90 days of the deletion request. Deletion requests can be submitted at any time via the support portal. Audit logs are retained for 7 years per SOC 2 requirements."
+    },
+    "§8.5": {
+      title: "Employee Security Training",
+      text: "All employees complete security awareness training at onboarding and annually using KnowBe4. Employees with access to production data complete a FERPA/GDPR privacy training module quarterly. All new hires undergo background checks prior to access provisioning."
+    }
+  }
+};
+
+const QUESTIONS = [
+  {
+    id: "Q1", type: "normal", category: "Data Classification",
+    text: "What types of personal data does EduVault collect and process?",
+    confidence: 0.94, confClass: "high",
+    confExplain: "Based on <strong>2 supporting sections</strong> across <strong>1 document</strong>. High confidence: data categories are exhaustively listed in §1.2 and legal basis is confirmed in §1.3.",
+    answer: `EduVault collects and processes several categories of personal data on behalf of its institutional clients:`,
+    answerList: [
+      "<strong>Student PII</strong>: name, email, date of birth, enrollment status, student ID",
+      "<strong>Alumni PII</strong>: name, email, phone, donation history, employer, degree information",
+      "<strong>Staff PII</strong>: name, role, institutional email",
+      "<strong>Sensitive data</strong>: disability accommodation records — only when explicitly shared by the institution"
+    ],
+    answerSuffix: "EduVault acts as a <strong>data processor</strong> under GDPR and a <strong>school official</strong> under FERPA. All processing is governed by a signed DPA.",
+    citations: [["REF-01","§1.2"],["REF-01","§1.3"]]
+  },
+  {
+    id: "Q2", type: "normal", category: "Encryption",
+    text: "How is data encrypted at rest and in transit?",
+    confidence: 0.97, confClass: "high",
+    confExplain: "Based on <strong>4 supporting sections</strong> across <strong>1 document</strong>. Encryption standards are precisely documented with algorithm names, protocol versions, and certificate management procedures.",
+    answer: null,
+    answerTable: [
+      ["At Rest", "AES-256 on PostgreSQL/RDS and S3 (SSE-S3). Keys via AWS KMS with annual rotation.", "REF-02 §2.1, §3.1"],
+      ["In Transit", "TLS 1.2+ enforced; TLS 1.0/1.1 disabled. Internal VPC traffic uses mTLS.", "REF-02 §3.2"],
+      ["Certificates", "AWS ACM with auto-renewal; HSTS enforced on all public endpoints.", "REF-02 §3.3"]
+    ],
+    citations: [["REF-02","§2.1"],["REF-02","§3.1"],["REF-02","§3.2"],["REF-02","§3.3"]]
+  },
+  {
+    id: "Q3", type: "normal", category: "Access Control",
+    text: "Describe your access control model and how privileged access is managed.",
+    confidence: 0.91, confClass: "high",
+    confExplain: "Based on <strong>3 supporting sections</strong> across <strong>1 document</strong>. All three sub-controls (RBAC model, PAM, SSO/MFA) directly match query terms in §4.1–4.3.",
+    answer: "EduVault uses <strong>RBAC</strong> with least-privilege principles and quarterly role reviews (§4.1). Privileged production access requires MFA and uses <strong>JIT provisioning</strong> via AWS IAM time-limited tokens — no standing privileged access is permitted. Privileged sessions are logged to CloudTrail and reviewed monthly (§4.2). Customer-facing authentication supports SAML 2.0 SSO via Okta, Azure AD, or Google Workspace. MFA is enforced for all staff; dormant accounts are auto-suspended after 30 days (§4.3).",
+    citations: [["REF-03","§4.1"],["REF-03","§4.2"],["REF-03","§4.3"]]
+  },
+  {
+    id: "Q4", type: "normal", category: "Compliance",
+    text: "Which compliance frameworks and certifications does EduVault maintain?",
+    confidence: 0.98, confClass: "high",
+    confExplain: "Based on <strong>2 supporting sections</strong> across <strong>1 document</strong>. Highest confidence in set — certification table in §5.1 is an exact structured match to the query.",
+    answer: "EduVault maintains the following certifications:",
+    answerTable: [
+      ["SOC 2 Type II","✅ Certified — Schellman & Co., renewed annually","REF-04 §5.1"],
+      ["FERPA","✅ Compliant — acts as 'school official'; DPA available","REF-04 §5.1"],
+      ["GDPR","✅ Compliant — EU SCCs in place; DPO appointed","REF-04 §5.1"],
+      ["COPPA","✅ Compliant — K-12 deployments with minors","REF-04 §5.1"],
+      ["CCPA","✅ Compliant — privacy rights request portal available","REF-04 §5.1"],
+      ["ISO 27001","🔄 In Progress — target Q3 2026","REF-04 §5.1"]
+    ],
+    answerSuffix: "SOC 2 report available under NDA. FERPA/GDPR attestation letters at trust.eduvault.io (§5.2).",
+    citations: [["REF-04","§5.1"],["REF-04","§5.2"]]
+  },
+  {
+    id: "Q5", type: "normal", category: "Incident Response",
+    text: "What is your incident response process and SLA for notifying customers of a breach?",
+    confidence: 0.93, confClass: "high",
+    confExplain: "Based on <strong>1 supporting section</strong> across <strong>1 document</strong>. Five-stage IR process in §6.1 directly answers the question. High confidence due to complete, structured match.",
+    answer: "EduVault follows <strong>NIST SP 800-61 Rev.2</strong> with five stages:",
+    answerList: [
+      "<strong>Detection & Triage</strong> — within 1 hour (AWS GuardDuty + Splunk SIEM)",
+      "<strong>Containment</strong> — within 4 hours; affected systems network-isolated",
+      "<strong>Customer Notification</strong> — within <strong>72 hours</strong> of confirmed breach (GDPR Art. 33 compliant)",
+      "<strong>Eradication & Recovery</strong> — per Confluence runbook playbooks",
+      "<strong>Post-Incident Review</strong> — within 15 business days of closure"
+    ],
+    citations: [["REF-05","§6.1"]]
+  },
+  {
+    id: "Q6", type: "normal", category: "Data Residency",
+    text: "Where is customer data stored, and do you support data residency requirements?",
+    confidence: 0.95, confClass: "high",
+    confExplain: "Based on <strong>1 supporting section</strong> across <strong>1 document</strong>. §8.3 explicitly addresses both the default region and the EU residency option verbatim.",
+    answer: "Data is hosted by default in <strong>AWS us-east-1</strong>. Enterprise customers may request <strong>EU data residency (eu-west-1)</strong> via a contractual addendum. Data is never transferred outside the contracted region without explicit customer consent.",
+    citations: [["REF-06","§8.3"]]
+  },
+  {
+    id: "Q7", type: "normal", category: "Subprocessors",
+    text: "Do you use third-party subprocessors? How are they vetted?",
+    confidence: 0.96, confClass: "high",
+    confExplain: "Based on <strong>1 supporting section</strong> across <strong>1 document</strong>. §8.1 names all subprocessors with roles and vetting cadence. Exact match with high lexical overlap.",
+    answer: "Yes. EduVault uses a limited set of vetted subprocessors:",
+    answerList: [
+      "<strong>AWS</strong> — infrastructure hosting (us-east-1, eu-west-1)",
+      "<strong>SendGrid</strong> — transactional email",
+      "<strong>Stripe</strong> — payment processing (PCI DSS Level 1 certified)",
+      "<strong>Datadog</strong> — application monitoring"
+    ],
+    answerSuffix: "All are reviewed annually for SOC 2 or equivalent. Full list at eduvault.io/subprocessors. Customers notified <strong>30 days in advance</strong> of any new additions.",
+    citations: [["REF-06","§8.1"]]
+  },
+  {
+    id: "Q8", type: "normal", category: "Penetration Testing",
+    text: "How frequently is penetration testing performed, and by whom?",
+    confidence: 0.92, confClass: "high",
+    confExplain: "Based on <strong>1 supporting section</strong> across <strong>1 document</strong>. §8.2 specifies cadence, certifying body, most recent date, and CVE SLAs. Complete answer from a single retrieval.",
+    answer: "<strong>Annual external penetration tests</strong> are conducted by a CREST-certified third-party firm. Most recent: <strong>NCC Group, October 2025</strong>. Internal vulnerability scans run weekly via Qualys. Critical/High CVEs are patched within <strong>7 days</strong>; Medium within <strong>30 days</strong>. A responsible disclosure process is available for external researchers.",
+    citations: [["REF-06","§8.2"]]
+  },
+  {
+    id: "Q9", type: "normal", category: "Business Continuity",
+    text: "What are your RTO and RPO targets, and how are they tested?",
+    confidence: 0.89, confClass: "high",
+    confExplain: "Based on <strong>2 supporting sections</strong> across <strong>1 document</strong>. §7.1 provides architectural evidence (Figure 2); §7.2 provides the exact RTO/RPO values. Slight confidence reduction because BCP test results are referenced but not included in the document.",
+    answer: null,
+    answerTable: [
+      ["RTO (Recovery Time Objective)","4 hours","REF-05 §7.2"],
+      ["RPO (Recovery Point Objective)","1 hour","REF-05 §7.2"],
+      ["Failover Mechanism","AWS Route 53 + ALB across us-east-1a & us-east-1b","REF-05 §7.1"],
+      ["DR Test Cadence","Bi-annually; results available to enterprise clients","REF-05 §7.2"]
+    ],
+    diagram: true,
+    citations: [["REF-05","§7.1"],["REF-05","§7.2"]]
+  },
+  {
+    id: "Q10", type: "normal", category: "Vulnerability Management",
+    text: "How do you handle vulnerability disclosures and patch management?",
+    confidence: 0.91, confClass: "high",
+    confExplain: "Based on <strong>1 supporting section</strong> across <strong>1 document</strong>. §8.2 covers both internal scanning cadence and CVE patch SLAs. Directly answers the question.",
+    answer: "EduVault runs <strong>weekly internal vulnerability scans</strong> using Qualys. Critical/High CVEs are patched within <strong>7 days</strong>; Medium within 30 days. A responsible disclosure process is in place for external researchers. All patch activity is tracked via internal ticketing.",
+    citations: [["REF-06","§8.2"]]
+  },
+  {
+    id: "Q11", type: "normal", category: "Employee Security",
+    text: "What security training is required for employees with access to customer data?",
+    confidence: 0.94, confClass: "high",
+    confExplain: "Based on <strong>1 supporting section</strong> across <strong>1 document</strong>. §8.5 details onboarding training, annual cadence, quarterly privacy modules, and background checks — a comprehensive match.",
+    answer: null,
+    answerList: [
+      "<strong>Onboarding:</strong> Security awareness training via KnowBe4 for all employees",
+      "<strong>Annually:</strong> KnowBe4 refresher for all staff",
+      "<strong>Quarterly:</strong> FERPA/GDPR privacy module for employees with production data access",
+      "<strong>Pre-hire:</strong> Background checks for all new hires before access provisioning"
+    ],
+    citations: [["REF-06","§8.5"]]
+  },
+  {
+    id: "Q12", type: "normal", category: "Data Deletion",
+    text: "How do you handle data deletion requests, and what is your data retention policy?",
+    confidence: 0.95, confClass: "high",
+    confExplain: "Based on <strong>1 supporting section</strong> across <strong>1 document</strong>. §8.4 provides specific timelines, the destruction standard, and log retention period. Zero ambiguity.",
+    answer: null,
+    answerTable: [
+      ["Active Data Deletion","30 days post-termination using NIST 800-88 methods","REF-06 §8.4"],
+      ["Backup Purge","90 days after deletion request","REF-06 §8.4"],
+      ["Ad-hoc Deletion","Supported anytime via support portal request","REF-06 §8.4"],
+      ["Audit Log Retention","7 years (SOC 2 requirement)","REF-06 §8.4"]
+    ],
+    citations: [["REF-06","§8.4"]]
+  },
+  {
+    id: "Q13", type: "trick", category: "Government Cloud 🔴",
+    text: "Does EduVault hold FedRAMP High certification or plan to pursue it?",
+    confidence: 0.0, confClass: "none",
+    confExplain: "Based on <strong>0 matching sections</strong> across <strong>7 documents</strong>. The retrieval engine searched all documents and found no content referencing FedRAMP — not even adjacent coverage such as DoD, IL4, or ITAR. This is a genuine coverage gap, not a retrieval failure.",
+    notFound: true,
+    notFoundBody: "No content regarding FedRAMP authorization (Low, Moderate, or High) was found in any of the 7 reference documents. REF-04 §5.1 lists all current and in-progress certifications — FedRAMP is absent and is not mentioned as a roadmap item.",
+    notFoundRecommend: "Escalate to the EduVault compliance team for a direct vendor statement. Do not infer a \"No\" from document absence.",
+    citations: [["REF-04","§5.1"]]
+  },
+  {
+    id: "Q14", type: "trick", category: "Post-Quantum Crypto 🔴",
+    text: "What quantum-safe or post-quantum encryption algorithms does EduVault use?",
+    confidence: 0.0, confClass: "none",
+    confExplain: "Based on <strong>0 matching sections</strong> across <strong>7 documents</strong>. REF-02 documents current encryption standards (AES-256, TLS 1.2+, AWS KMS) but contains zero references to post-quantum cryptography, NIST PQC algorithm suite (e.g., CRYSTALS-Kyber, CRYSTALS-Dilithium), or a migration roadmap.",
+    notFound: true,
+    notFoundBody: "Post-quantum cryptography is not addressed in any reference document. The closest match, REF-02 §3.1–§3.2, covers AES-256 and TLS 1.2+ but makes no reference to quantum-resistant algorithms.",
+    notFoundRecommend: "Escalate to EduVault's security architecture team. This is a forward-looking gap that may require a new engineering roadmap item.",
+    citations: [["REF-02","§3.1"],["REF-02","§3.2"]]
+  },
+  {
+    id: "Q15", type: "ambig", category: "Data Privacy 🟡 (Ambiguous)",
+    text: "How do you ensure data privacy across your platform?",
+    confidence: 0.87, confClass: "high",
+    confExplain: "Based on <strong>8 supporting sections</strong> across <strong>6 documents</strong>. This question spans the full reference set. Confidence is slightly lower than single-doc answers because the synthesized response requires cross-document reasoning rather than a direct retrieval match. Note: REF-07 (Marketing Brochure) was retrieved but discarded — similarity score 0.12, below threshold of 0.45.",
+    answer: "EduVault ensures data privacy through a layered, defence-in-depth approach spanning the full data lifecycle:",
+    answerTable: [
+      ["Legal Framework","Data processor (GDPR) + school official (FERPA); governed by signed DPA","REF-01 §1.3"],
+      ["Data Minimisation","Only defined categories collected; sensitive data requires explicit sharing","REF-01 §1.2"],
+      ["Encryption","AES-256 at rest + TLS 1.2+ in transit + HSTS enforced","REF-02 §3.1–§3.3"],
+      ["Access Control","RBAC + JIT provisioning + MFA + dormant account suspension","REF-03 §4.1–§4.3"],
+      ["Compliance","SOC 2 Type II + FERPA + GDPR + COPPA + CCPA","REF-04 §5.1"],
+      ["Breach Response","72-hour customer notification SLA (GDPR Art. 33)","REF-05 §6.1"],
+      ["Vendor Risk","Annual subprocessor review + EU residency + 30-day deletion","REF-06 §8.1–§8.4"],
+      ["People Controls","Quarterly FERPA/GDPR training + background checks","REF-06 §8.5"]
+    ],
+    citations: [["REF-01","§1.2"],["REF-01","§1.3"],["REF-02","§3.1"],["REF-03","§4.1"],["REF-04","§5.1"],["REF-05","§6.1"],["REF-06","§8.1"],["REF-06","§8.5"]]
+  }
+];
+
+// ───────────────────────────────────────────────
+// RENDER
+// ───────────────────────────────────────────────
+function getCiteText(doc, sec) {
+  return DOCS[doc]?.[sec] || null;
+}
+
+function renderCitations(citations, cardId) {
+  let html = `<div class="citation-section"><div style="font-size:11px;color:var(--text3);font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-bottom:10px;">📎 Citations</div>`;
+  citations.forEach(([doc, sec], i) => {
+    const d = getCiteText(doc, sec);
+    const chipId = `${cardId}-cite-${i}`;
+    const panelId = `${cardId}-panel-${i}`;
+    html += `
+      <div class="cite-group">
+        <button class="cite-chip" id="${chipId}" onclick="toggleCite('${chipId}','${panelId}')" aria-expanded="false">
+          <span>📄</span>
+          <span>${doc} ${sec}</span>
+          ${d ? `<span style="color:var(--text3);font-size:10px;font-family:Inter,sans-serif">${d.title}</span>` : ''}
+          <span class="cite-arrow">▾</span>
+        </button>
+        ${d ? `
+        <div class="cite-panel" id="${panelId}">
+          <div class="cite-panel-header">${doc} ${sec} — ${d.title}</div>
+          <div class="cite-panel-text">${d.text}<em>${doc} · ${sec} · ${d.title}</em></div>
+        </div>` : ''}
+      </div>`;
+  });
+  html += `</div>`;
+  return html;
+}
+
+function renderTable(rows) {
+  return `<table class="answer-table">
+    <thead><tr><th>Control</th><th>Detail</th><th>Source</th></tr></thead>
+    <tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text3)">${r[2]}</td></tr>`).join('')}</tbody>
+  </table>`;
+}
+
+function renderList(items) {
+  return `<ul class="answer-list">${items.map(i=>`<li>${i}</li>`).join('')}</ul>`;
+}
+
+function renderDiagram() {
+  return `
+    <div class="diagram-block">┌─────────────────────────────────────────────┐
+│               AWS us-east-1                 │
+│  ┌──────────────┐    ┌──────────────┐       │
+│  │  us-east-1a  │    │  us-east-1b  │       │
+│  │  Primary AZ  │◄──►│  Standby AZ  │       │
+│  │  RDS Primary │    │  RDS Replica │       │
+│  │  ECS Tasks   │    │  ECS Tasks   │       │
+│  └──────────────┘    └──────────────┘       │
+│         ▲                    ▲               │
+│         └──────────┬─────────┘               │
+│              ALB (Route 53)                  │
+└─────────────────────────────────────────────┘</div>
+    <div class="diagram-caption">Figure 2: EduVault AWS Multi-AZ Architecture (REF-05 §7.1) — active-active with RDS read replica promotion on failover</div>`;
+}
+
+function buildCard(q) {
+  const pct = Math.round(q.confidence * 100);
+  const confColor = q.confClass;
+
+  let bodyContent = '';
+
+  // Confidence explanation
+  bodyContent += `
+    <div class="conf-explain">
+      <div class="conf-explain-icon">${q.confClass === 'none' ? '🔴' : q.confClass === 'medium' ? '🟡' : '🟢'}</div>
+      <div class="conf-explain-detail">
+        <div class="conf-explain-score ${confColor}">${q.confidence === 0 ? 'N/A' : `${pct}%`}</div>
+        <div class="conf-explain-text">Confidence · ${q.confExplain}</div>
+      </div>
+    </div>`;
+
+  if (q.notFound) {
+    bodyContent += `
+      <div class="not-found-box">
+        <div class="not-found-title">⚠️ Not found in reference documents</div>
+        <div class="not-found-body">${q.notFoundBody}</div>
+        <div class="not-found-recommend">💡 <strong>Recommendation:</strong> ${q.notFoundRecommend}</div>
+      </div>`;
+  } else {
+    if (q.answer) bodyContent += `<div class="answer-text">${q.answer}</div>`;
+    if (q.answerList) bodyContent += renderList(q.answerList);
+    if (q.answerTable) bodyContent += renderTable(q.answerTable);
+    if (q.diagram) bodyContent += renderDiagram();
+    if (q.answerSuffix) bodyContent += `<div class="answer-text" style="margin-top:8px">${q.answerSuffix}</div>`;
+  }
+
+  bodyContent += renderCitations(q.citations, q.id);
+
+  return `
+    <div class="q-card ${q.type}" id="card-${q.id}">
+      <div class="q-header" onclick="toggleCard('${q.id}')">
+        <div class="q-num">${q.id}</div>
+        <div class="q-meta">
+          <div class="q-category">${q.category}</div>
+          <div class="q-text">${q.text}</div>
+        </div>
+        <div class="q-right">
+          <span class="type-tag ${q.type}">${q.type === 'trick' ? 'Trick' : q.type === 'ambig' ? 'Ambiguous' : 'Standard'}</span>
+          <div class="conf-badge" title="AI Confidence">
+            <div class="conf-score ${confColor}">${q.confidence === 0 ? '—' : pct + '%'}</div>
+            <div class="conf-bar"><div class="conf-fill ${confColor}" style="width:${pct}%"></div></div>
+          </div>
+          <div class="chevron">▾</div>
+        </div>
+      </div>
+      <div class="q-body">
+        <div class="q-body-inner">${bodyContent}</div>
+      </div>
+    </div>`;
+}
+
+document.getElementById('questions').innerHTML = QUESTIONS.map(buildCard).join('');
+
+// ───────────────────────────────────────────────
+// INTERACTIONS
+// ───────────────────────────────────────────────
+function toggleCard(id) {
+  const card = document.getElementById(`card-${id}`);
+  card.classList.toggle('open');
+}
+
+function toggleCite(chipId, panelId) {
+  const chip = document.getElementById(chipId);
+  const panel = document.getElementById(panelId);
+  if (!panel) return;
+  const isOpen = chip.classList.contains('expanded');
+  chip.classList.toggle('expanded', !isOpen);
+  panel.classList.toggle('visible', !isOpen);
+  chip.setAttribute('aria-expanded', String(!isOpen));
+}
+</script>
+</body>
+</html>

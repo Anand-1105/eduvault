@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-03-01T02:21:49.716003",
+  "concurrent_users": 5,
+  "questions_per_user": 20,
+  "success_rate": "5/5",
+  "total_duration": 12.53366756439209,
+  "avg_user_latency": 12.227886056900024,
+  "raw_results": [
+    {
+      "user": 1,
+      "status": "success",
+      "latency": 11.62248945236206,
+      "questions": 20
+    },
+    {
+      "user": 4,
+      "status": "success",
+      "latency": 12.365173101425171,
+      "questions": 20
+    },
+    {
+      "user": 2,
+      "status": "success",
+      "latency": 12.371082067489624,
+      "questions": 20
+    },
+    {
+      "user": 3,
+      "status": "success",
+      "latency": 12.376055479049683,
+      "questions": 20
+    },
+    {
+      "user": 5,
+      "status": "success",
+      "latency": 12.404630184173584,
+      "questions": 20
+    }
+  ]
+}

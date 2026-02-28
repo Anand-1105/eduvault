@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-03-01T02:21:07.489561",
+  "total_questions": 200,
+  "answered": 200,
+  "errors": 0,
+  "total_latency_sec": 26.671298265457153,
+  "avg_latency_per_q": 0.13335649132728578,
+  "memory_delta_mb": 0.0390625
+}

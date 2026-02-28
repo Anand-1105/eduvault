@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-03-01T02:18:37.313056",
+  "results": [
+    {
+      "file_name": "doc_40mb.pdf",
+      "file_size_mb": 41.348267555236816,
+      "upload_time": 2.1085095405578613,
+      "ingest_time": 0.00838780403137207,
+      "total_time": 2.1168973445892334,
+      "chunk_count": 589,
+      "chunks_per_sec": 70221.00156334385
+    },
+    {
+      "file_name": "doc_50mb.pdf",
+      "file_size_mb": 51.684828758239746,
+      "upload_time": 2.39689040184021,
+      "ingest_time": 0.007430553436279297,
+      "total_time": 2.4043209552764893,
+      "chunk_count": 736,
+      "chunks_per_sec": 99050.49554001156
+    },
+    {
+      "file_name": "doc_25mb.pdf",
+      "file_size_mb": 25.84176254272461,
+      "upload_time": 1.2184035778045654,
+      "ingest_time": 0.007828235626220703,
+      "total_time": 1.2262318134307861,
+      "chunk_count": 368,
+      "chunks_per_sec": 47009.315709325696
+    },
+    {
+      "file_name": "doc_25mb.pdf",
+      "file_size_mb": 25.84176254272461,
+      "upload_time": 1.390721321105957,
+      "ingest_time": 0.012664318084716797,
+      "total_time": 1.4033856391906738,
+      "chunk_count": 368,
+      "chunks_per_sec": 29058.019353138297
+    },
+    {
+      "file_name": "doc_25mb.pdf",
+      "file_size_mb": 25.84176254272461,
+      "upload_time": 1.2572414875030518,
+      "ingest_time": 0.008710861206054688,
+      "total_time": 1.2659523487091064,
+      "chunk_count": 368,
+      "chunks_per_sec": 42246.10991898402
+    }
+  ]
+}

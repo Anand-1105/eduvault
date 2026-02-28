@@ -1,0 +1,10 @@
+COMPANY POLICY MANUAL
+
+1. Data Retention
+The maximum data retention period is strictly 30 days for all tenant data. After 30 days, data is securely wiped from our servers.
+
+2. Password Security
+Are passwords stored in plaintext internally? Absolutely not. All passwords are encrypted and hashed using bcrypt with a work factor of 12. We never store them unencrypted.
+
+3. General Security
+Our security is considered industry-leading and very good. We comply with SOC2 and ISO27001.

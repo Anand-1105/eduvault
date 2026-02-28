@@ -1,0 +1,5 @@
+§3.1 Encryption at Rest  
+All customer data stored in EduVault is encrypted using AES-256 with AWS KMS.
+
+§4.2 Incident Response  
+Security incidents are triaged within 1 hour and contained within 4 hours.
